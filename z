@@ -3922,6 +3922,11 @@ https://tvizle.tr/api/yayin?c=pmc
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAQ1qIwIdYqTQ4_kbIVfFicr8tBRi6GCTEk270_ntqyYALJ8l-fVkxZRtrd0UabOLFI5rOskjJf8EUHsIpuo7eOyjM9K5mE_oOL8X8BhSZeBGxhN2wTbM3c4JeDGCdz_xbLtgZCbj4UFGdWRp9WVEw4tAJoFaBAXweh8SmNcdpipfNYNtVTn32zOGFndmt/s1920/81004.png" group-title="🔹Music",Óčko Star
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl22up06vm9ljfsQsEizqVHc8qK1x7RY0VmvEf1UhQUd6H0RC77zLnNsWEgiZwX4bTbGFe88BLgOj_IqQByp4_1VwJPbjmA_2vFUP9POoal1pyouEthYINO13s1j7vefVXddwgfExvrwKsJVKByaK378t3pMK1iwzAn7uhUHD6XU5zEL7WmSW3mAt8WFr-/s1600/91490.png" group-title="🔹Music",Deluxe Music
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=deluxe-music
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/VvHQLnZq/Oxygen.png" group-title="🔹Music",Oxygen Music
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
@@ -4659,6 +4664,11 @@ https://tvizle.tr/api/yayin?c=trace-uk
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=trace-brazuca
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidNlLI7LOq8WFiqM4MGStPCPXdxgWfG8kG2A_gkHBmBpffuStIpmjJd4ue6ZR3JYxe82J0J0Yl9RGPhaJnEkMB50XMIfumsVY_sKaUvCBcDziNwF9syyVBd1PfkiF8lTF9WQVSdH03T_f6iwcc8KiNNYrlmiEFHX0ggsKwY5OC4uXpMT-HdKzqXaHAVcvU/s1600/91487.png" group-title="🔹Music",Trace Sport Stars
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=trace-sport-stars
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_YiPuaPdimVgo4NRJaV9waLKauYbb_75nyXQwWXTLNDvvxDK8YbvGxfSJvmvbhj-hmWzH6v7xaTtfz0ga49A3rTYvjYNUEGCE9Fr2Y0hrnc3rqhBx-6CLVGrf2XkQyKv8IP7WgMzu14w44PnFv7OARf740ezK2_5FIBNhhl7dBKzhWDasytZzlASlQkYV/s1600/91486.png" group-title="🔹Music",Trace Urban
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
