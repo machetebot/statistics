@@ -4088,8 +4088,18 @@ rtmp://vkvsd209.okcdn.ru/playback/4541149555686?stkn=e-ZTX9edu5x8R1DnwbgjgisbzB1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=vantage-dance
 
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFLPk23Bc3VjrLyax84E_B3iIImXt3HsAXdFi3rMgHhdOPZv33eWDziH009ytN2dtkDKU3mPPQeuQ-5XQM_aSV8-9zcV7FViTDpFr1j4PX0Gs-fRTQnglye2Ut-gCvVUevpAGpwisnlohf-VWrwF78uzfaXsKjlpT5r7nN64S7sLS4evnzURG38zZ57VEy/s1600/91491.png" group-title="🔹Music",Deluxe Dance
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=deluxe-dance
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/HL3rzJgf/DSTV.png" group-title="🔹Music",Dance Star
 https://mbit1.worldcast.tv/dancetelevisionseven/stream_0.m3u8
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipx9Lyfsv-tZ7FMO0e0SoGJ5ACyAOWGWrnFfkcGozoECqKZtPjugY7iIWebTiwlD7JogBSxea1_XBSqCJVsO26jggTzUFUla525aRz3RjDGuYAkKEDmu3IT4qxZpVx8WoYntJyv52hw72lYtj565WFddPx-UsKGXlQiJxY1yXnksJLVO4froz23YOPobm9/s1600/91493.png" group-title="🔹Music",Music India
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=music-india
 
 #EXTINF:-1 tvg-id="Vevo70's" tvg-logo="https://i.postimg.cc/zvC3j5v7/Vevo70s.png" group-title="🔹Music",Vevo 70's
 https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8
