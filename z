@@ -3809,6 +3809,12 @@ https://tvizle.tr/api/yayin?c=hi-yah
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.71 Safari/537.36
 https://zharlzzz.short.gy/Mclassic
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dVc0H8TJ/4Ace-TVClassic.png" group-title="🔹Music",4Ace Classic Hits
+#EXTVLCOPT:http-referrer=https://www.4ace.tv/
+#EXTVLCOPT:http-origin=https://www.4ace.tv/watch/4acetv-classic-hits
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/JCK572F1W9G64M5LPR44/hls3/now,-1m/m.m3u8
+
 #EXTINF:-1 tvg-id="tcnksaodt7.us" tvg-logo="https://i.postimg.cc/3xtChx7G/TCN-Logo-1920x1080-300dpi-white-text.jpg" group-title="🔹Music",The Country Network
 https://a-cdn.klowdtv.com/live2/countrytv_720p/chunks.m3u8
 
@@ -3860,8 +3866,10 @@ https://tvizle.tr/api/yayin?c=vantage-classic
 #EXTINF:-1 tvg-id="4everMusic.ua@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlDfQG3ysZXfXallyDVvY79MupfuZiIWafpiFt1fXglrF-ZETwpunlv6P9MPhLJwfl7O57PQDRpzhndekt2M_AUrjdw_2pu6MA7QG9ARk2OOGyV41qUB38atncAp9YoQD-yGVpseHhZMQXuK1i1Et2Y-zTnAPeh-uVasACT8R4SxLMrkT-K1kXTTSCZDJb/s278/81036.png" group-title="🔹Music",4Ever Music
 #EXTVLCOPT:http-referrer=https://prosto.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-http://iptv.prosto.tv:7000/ch132/video.m3u8?secret=cledwwov
 #https://iptv.prosto.tv/ch132/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/QdpHY0R1/Vintage-Music.png" group-title="🔹Music",Vintage Music
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC599CYGifkcNYzPDdrWnqDL7nidShIlrDxJTN8kQpLiithMAOImwzRHvU_0XkMhCjabinBDYhJr8WMNFXYfPfqXNRc6aDoBZV9Nwi-PJX5b3-WOxAfVw7xFoCXM6ZNehpiA9MMoFoHBzkkUL8neIZMdn-Gg5LPABWxRidLDurP_TYnNWIgRBNrzOwCzL/s768/87449.png" group-title="🔹Music",Wox TV
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
@@ -4059,13 +4067,6 @@ https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MU
 #EXTINF:-1 tvg-id="MTVClassic.us@BR" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQMS1mwL3pS3Wkwoel2_pRTCBBG21DN73EBHgHCrCP9nsGVssqdu4bpqN8875U3Z-ENPGkieJP7c_4xlvtkcX7mHFSflB1XC_i2S3YqbJfslD7mGHH0stb8xSfa4XjCcFbUR1sPwMY0jSCLeUbwvUsRhOsMZtLdABv35BRgAxQ0wcKx6FXJJXdxKXk4vp/s474/81035.png" group-title="🔹Music",MTV Classic Brazil
 https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
 
-#EXTINF:-1 tvg-id="4AceTV" tvg-logo="https://i.postimg.cc/dVc0H8TJ/4Ace-TVClassic.png" group-title="🔹Music",4Ace Classic Hits
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.71 Safari/537.36
-https://cors-proxy.cooks.fyi/https://d3s7x6kmqcnb6b.cloudfront.net/hls/OZWUU3Y/708115480C21/m.m3u8
-
-#EXTINF:-1 tvg-id="VintageClassic" tvg-logo="https://i.postimg.cc/QdpHY0R1/Vintage-Music.png" group-title="🔹Music",Vintage Music
-https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Xqr8P2Sv/Extrema-Music.png" group-title="🔹Music",Extrema Music
 https://627bb251f23c7.streamlock.net:444/MetaldelCielo/MetaldelCielo/playlist.m3u8
 
@@ -4077,13 +4078,15 @@ rtmp://vkvsd279.okcdn.ru/playback/9855673772950?stkn=YBV5uaE8DFoAERCna3gEsPoTOBg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=europa-plus-tv
 
-#EXTINF:-1 tvg-id="TotalDance" tvg-logo="https://i.postimg.cc/gjRXTZm7/TOTAL-DANCE-TV.png" group-title="🔹Music",Total Dance
-https://iptv02.eurocable.co.hu:15400/BR-TOTALDANCEHD/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gjRXTZm7/TOTAL-DANCE-TV.png" group-title="🔹Music",Totalmusic Dance
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=totalmusic-dance
 
 #EXTINF:-1 tvg-id="TechnoDance" tvg-logo="https://i.postimg.cc/q7P99qQV/TECHNO-DANCE.png" group-title="🔹Music",Techno Dance
 rtmp://vkvsd209.okcdn.ru/playback/4541149555686?stkn=e-ZTX9edu5x8R1DnwbgjgisbzB1beBNoxl_LZ2lou4j4fANC5UHg5npDk3LhtywSTwvESyIV3dA&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6sGIHbLjD274q24-viuMkPOcqjUXEG6j3HFkK740SwJuwxuo7NPaKi_ixqCIsMK2SFjS12ZHiJJReXcKcLWUg96FQUuqbtoeW1qVe75dKKBTIfTkk26ucPdkan-aTgX8ybaiVDe53jAOhEelkpQDpofPXlvzww9vx3mnQtflen6NiRU69Ikb96_SUiAik/s216/81212.png" group-title="🔹Music",Vantage Dance
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiThCt8TlJER-nxMHHmq69oYL2x3tq2UO_0WfwOL5Gv25VuZoDWn170qCTkCNskDV66cwgX1IZyOcanEMnCXFLoavGnR4WgzaRbqX6kipg4R_EeOOIpBwnmI5DUsFlW_vuKh4ZFFISqFCeMJImwUYGSUe8y5k54X58DFH-EiMWr_kc1R6EKHysMwntoJoLs/s1600/91494.png" group-title="🔹Music",Vantage Dance
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=vantage-dance
