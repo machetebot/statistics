@@ -3902,6 +3902,12 @@ https://live03-col.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/manifest_hr.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=patagonia-radio-tv
 
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ2LtgcziUNRd0qrwqhyMK00ouDVlWUSR10CIo4sTP5LNzFhjA6VontSWMOH7dExWQQ0mqn6fp6AhJjp9-0opp5XNn1ofgbu7AnlSqMEnUvJ7bwCA6H7lokdU2_wBOwb5YI0avLGqE5oWBkZCw0ppXvvUUkjx6q9sKfTix-K-ikl4lbNsl5GL2Dc2J5UhB/s1600/91497.png" group-title="🔹Music",4Ace TV
+#EXTVLCOPT:http-referrer=https://www.4ace.tv/
+#EXTVLCOPT:http-origin=https://www.4ace.tv/watch/4acetv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/DY8Y4Y7DTGATM8OP74HE/hls3/now,-1m/m.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkXS6SOBhHJjajKg7oUIzEaKEOuJiB5d_iIFPZUXRYNc38ZtStuFZZHk2nyeHo_IuuDFfr2mcOMOnkAxUQ998L2Fn5BYXrwZq3BMWbHB8ZNUFaP43AJIS143PFlyvIp7oYVVXEtYC_2PTD0p8TxoDiUO0G4SJluP7Imzt8yDz0L06efgt0RrkUCUGHPCvP/s1600/90742.png" group-title="🔹Music",Music Information Channel
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
