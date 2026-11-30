@@ -1910,13 +1910,13 @@ https://d2aefbad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVF
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/4xQspbph/UNXPL.png" group-title="🔹Documentaries",UnXplained Zone by HISTORY
 https://53257bca.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX1VuWHBsYWluZWRab25lX0hMUw/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="🔹Documentaries" tvg-id="105.astro" tvg-logo="https://i.postimg.cc/CMRdvGmB/3-1x1-(1).png",How To by WarnerTV
+#EXTINF:-1 tvg-id="" group-title="🔹Documentaries" tvg-id="105.astro" tvg-logo="https://i.postimg.cc/CMRdvGmB/3-1x1-(1).png",How To by WTV
 https://zharlzzz.short.gy/Ki4vuJ
 
 #EXTINF:-1 tvg-id="" tvg-logo="http://whiplash.cc/assets/img/channels/atlas.png" group-title="🔹Documentaries",Atlas
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 
-#EXTINF:-1 channel-id="mjh-sky-fast2" tvg-id="mjh-sky-fast2" tvg-logo="https://i.postimg.cc/SQHdx63d/WBTV-Deadliest-Catch.png" group-title="🔹Documentaries",Deadliest Catch by WarnerTV
+#EXTINF:-1 channel-id="mjh-sky-fast2" tvg-id="mjh-sky-fast2" tvg-logo="https://i.postimg.cc/SQHdx63d/WBTV-Deadliest-Catch.png" group-title="🔹Documentaries",Deadliest Catch by WTV
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/sky-fast2.m3u8 
