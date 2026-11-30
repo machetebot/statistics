@@ -1899,7 +1899,7 @@ https://fast-channels-prod.akamaized.net/out/v1/6fbb677b6ffc4a4fac47a8fd85c8b333
 #EXTINF:-1 tvg-id="TrueHistory.us" tvg-logo="https://i.postimg.cc/nhxCGc8w/TH.png" group-title="🔹Documentaries",True History
 https://linear-188.frequency.stream/dist/xumo/188/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaIbk3JyBSRoLhR7LU54WjZumwNbDwOU2pE2Ef0YzR0z4irUZ_rFsRLBLWOG8fyTyvaN4Gg43AJVBcLhm6e_RqWv-JHpZlL07WGwuteWxPKSWd-_GGHkKccU0RMc4Pb-wWPZVdFSaTqzHr97JhXt0s321uTtyocy4J9m_dnqraH_uMUhdRMVK6a9Gw3iJ0/s1600/91230.png" group-title="🔹Documentaries",Mysterious Worlds by WTV
+#EXTINF:-1 tvg-id="MysteriousWorlds.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaIbk3JyBSRoLhR7LU54WjZumwNbDwOU2pE2Ef0YzR0z4irUZ_rFsRLBLWOG8fyTyvaN4Gg43AJVBcLhm6e_RqWv-JHpZlL07WGwuteWxPKSWd-_GGHkKccU0RMc4Pb-wWPZVdFSaTqzHr97JhXt0s321uTtyocy4J9m_dnqraH_uMUhdRMVK6a9Gw3iJ0/s1600/91230.png" group-title="🔹Documentaries",Mysterious Worlds by WTV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5d264da818cdcc2b79aed140c7513d30:f72e7aee419cfb474ee38ba664c5edef
 https://a51aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/9w8aklof7x/out/v1/9d30f39ba2464bb4a764e337ba0f03ad/cenc.mpd?encoding=segmentBase 
@@ -4830,13 +4830,13 @@ https://a-cdn.klowdtv.com/live2/nautical_720p/chunks.m3u8
 https://linear-205.frequency.stream/dist/glewedtv/205/hls/master/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="DuckHunting" tvg-logo="https://i.postimg.cc/4365m5jQ/Duck-Hunting-TV.png" group-title="🔹Outdoors",Duck Hunting TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_mxObg9z3H-1xRY0X7O9HJI81cw0w1Ntk7_xevTIUGY4zMteoZERvcn5HH3Y2C-xdDQcC77hPVg0WCTzdlNtJAoTJszOxp88tYwUsXM8DMBIaW3AGi9dAMIaY5yHIAcnPygr6BhMEcePGWwq1sISzoAVSHxdhpYFn3G7bjGm8V4DGOTLbF14i6HIIx2-I/s1600/91528.png" group-title="🔹Outdoors",Duck Hunting TV
 https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/bw9ckKDv/Outdoor-America.png" group-title="🔹Outdoors",Outdoor America
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVGJgjMpSRc9Qvt-19IauSrRKIWaAs7Dt6JO3nmAwHHvSPURZiyrQ6GYaDmJAmlLj2Rt4uhAStl4EodtH7MuQquIe0FslagVcxUYM6Y6SrorBAE-sRgisP3WukUrSPK5dn5bvXz4wyP2Z7n4Nv064qbPDpJDBnf7jNJc9gk5oTcdKtgfQouJC6h4Po_MCB/s1600/91531.png" group-title="🔹Outdoors",Outdoor America
 https://3100d8a6ad764beb9da3c6ebf285ba1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-600-OUTDOORAMERICA-FREELIVESPORTS/mt/freelivesports/600/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AmericanStories" tvg-logo="https://i.postimg.cc/CKpTqwx1/American-Stories.png" group-title="🔹Outdoors",American Stories
+#EXTINF:-1 tvg-id="AmericanStories" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyVLwYNbPneOLK4cbUdSRzJFNQ8uN-G6u4MjJxQ4Q30oufI2KDgoPg2a4Mrz_CeJZhsW5zlYPkXZpxR_vzrmDf0DMU7mU2DD_cBncOv7I5XYQ-pWUpVv-buJGcGHaX8DiKf_3ue8Fs3YpFSIrOdm2Sgjsr4ZqPHq8kJh7WOGKOYxicISWvowxUyEBMT1nw/s1600/91536.png" group-title="🔹Outdoors",American Stories
 https://a1a41a9beb9342598598b5f6dd94fb56.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1016-ASN-FREELIVESPORTS/mt/freelivesports/1016/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3wNp2QSZ/Ohota-i-rybalka.png" group-title="🔹Outdoors",Охота и рыбалка
