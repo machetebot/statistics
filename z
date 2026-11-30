@@ -4929,7 +4929,7 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f1acdaa8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=dora-tv
 
-#EXTINF:-1 tvg-id="SouthPark.us"" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmKkSB1YhNtqp8bfvTlk43JL0NSpZZe1fu0C3SJcfudOajfAlsSIKmzUQGfVzoQ1i7eGTjobb8cUbi51OygRQlSipR2Y4L2oVKGfnSnYwAowDs63wrxCBpTQwml3u7Ef14DYMdYLEoLWTvbj7P8Bu88UQKp6TjIv3tlvE8L4CPTlvB4J-bB6k1_uIPd4yF/s1600/91519.png" group-title="🔹Kids",South Park
+#EXTINF:-1 tvg-id="SouthPark.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmKkSB1YhNtqp8bfvTlk43JL0NSpZZe1fu0C3SJcfudOajfAlsSIKmzUQGfVzoQ1i7eGTjobb8cUbi51OygRQlSipR2Y4L2oVKGfnSnYwAowDs63wrxCBpTQwml3u7Ef14DYMdYLEoLWTvbj7P8Bu88UQKp6TjIv3tlvE8L4CPTlvB4J-bB6k1_uIPd4yF/s1600/91519.png" group-title="🔹Kids",South Park
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=south-park
