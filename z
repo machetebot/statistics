@@ -2012,6 +2012,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/c9sshqw4lf/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8
 
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0Ny09KhH/Viasat-History.png" group-title="🔹Documentaries",Viasat History 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2086,10 +2087,17 @@ https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 https://get.perfecttv.net/astro_10802.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=lovenature
 
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ4OzqBDEdaWLklNhyvYOVsA8paMT_RmkXrKVE24cwlqdLNGkjrz3qKB0wH4-SCaIwlh99zNhXaG_m2bTojx3Z-am_mhA_W_ghug4Exw0y3r4rV2RRDr93wvYeuHRPD5MOZ6178-fXJklsSRzAmVCv4-s1rjvipMHtj_W_1H2thNM2DXi8J3QvXdIsbsRC/s1600/91607.png" group-title="🔹Documentaries",Digi World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/digiworld/mono.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kM8xQBnQ/Digi-Animal-World-(2012-n-v-).webp" group-title="🔹Documentaries",Digi Animal World
 #EXTVLCOPT:http-referrer=https://rundle.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://rundle.tv/api.php?src=https://xn--z6ut02b7b.store/digianimalworld/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY6YJqd8F7MhoFWnC_tCwWatt_wbStF9iYtImKHmcg0vB3uPQOifJj7Xua9pG0s8jHVmKbw0_sJ_xrE5s6zF9Cz4aBmRmbSUXfEE7Smkgtair6h6vhjUAoui7ksOxGkrrsITEJ0uBoMjJ1xK2QzBbOW1t-E2AlKAJSCJQSKVchHv7w9oLpwn6iJXuIXsgq/s1600/91604.png" group-title="🔹Documentaries",Digi Life
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/digilife/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kgw4kx2d/logo-big.png" group-title="🔹Documentaries",Earth Touch TV
 https://autentic-adventure-earth-1-gb.lg.wurl.tv/playlist.m3u8
