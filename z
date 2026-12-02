@@ -2347,6 +2347,10 @@ https://cdn-sp2.satlabscloud.com.br/CAZE_TV/index.m3u8?token=ulDZjn1kAAan1kzoXmU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=claro-sports
 
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFyuOn7qbBkckJy1uQrO5fdS7w8OG3BmDi1EDMd79IOvfI1ym2N1mpZ8Yw6diZ5_u9kQDJGHEoW0NFTst0Y1BrDW0h12YYhGrhbG5kh_RhDRDJgavquh6z5o-V2HPp_QnTgcEH05GGfekaH5ghyphenhyphen6oAR8aFQQgHvf8gkaoxyl8wlUvP7b40sd-UOyduDkTP/s1600/91603.png" group-title="🔹Sports",5Sport 4K
+#EXTVLCOPT:http-referrer=https://freetv.studio/channel/5Sport4K.il
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBaP7EstiX8r1cFP991igarA6cBWZ9PLhFSa5qPfhljUrg2Nng8lnmJZfjYf10gCI_LUPnSBX3CrnoothuIGCV3fNLB8Obv5rg9bV-l4rtVIqxRi-2JpIQY2VBEq2Ms6k-NM9Bs4hzOEKJEWd5hWjo4zACWTGcZdhsQT9ouIsKiV28S55UjdxyZRxkMyNn/s1600/91601.png" group-title="🔹Sports",Cowboy+ Sports
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 
