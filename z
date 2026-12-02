@@ -2093,8 +2093,7 @@ https://get.perfecttv.net/astro_10802.mpd?username=vip_3klp0es8&password=wg3piwE
 https://sporio.tv/api/proxy?url=https://dokagents.site/live/digiworld/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kM8xQBnQ/Digi-Animal-World-(2012-n-v-).webp" group-title="🔹Documentaries",Digi Animal World
-#EXTVLCOPT:http-referrer=https://rundle.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/digianimalw/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY6YJqd8F7MhoFWnC_tCwWatt_wbStF9iYtImKHmcg0vB3uPQOifJj7Xua9pG0s8jHVmKbw0_sJ_xrE5s6zF9Cz4aBmRmbSUXfEE7Smkgtair6h6vhjUAoui7ksOxGkrrsITEJ0uBoMjJ1xK2QzBbOW1t-E2AlKAJSCJQSKVchHv7w9oLpwn6iJXuIXsgq/s1600/91604.png" group-title="🔹Documentaries",Digi Life
 https://sporio.tv/api/proxy?url=https://dokagents.site/live/digilife/mono.m3u8
@@ -2386,7 +2385,7 @@ https://ottstudio-global.b-cdn.net/live/21/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZuNTMo908GT6MU4TkK6kjRfTeDH38ItTPyMQ8-mrxWp3OQ_sCz7M100Ji5DeCQTDO-LtvHMP19avWmxVZdDKqD82vwfgfCEEpDJm3-l4ojE6zjX9JNAdMYAAdOIzjgYeG5UcgBA4b_-kbuNeVJS3AhX5VqWvsQAyVMaWQXyn3_uxcyr8_MHebv-gwPpMB/s755/80850.png" tvg-chno="612" group-title="🔹Sports",Womens Sports Network
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgV46sfNRDKhvq6v8GlU3uBTbD5ErfBxBrIk7sEWNKDKnD0Mgq43zGmZcfDQerQFQd2sNB8LzqMbisa6aT6Pg1bFe_9jH1IZmeEIVlysKQAr83npEbQitlFmi9uHfMkOWSB-1dps3uEWPI13wP8NY4jTmU8AqkOgaWhzMTkEX6e_kQyiCMbos_3uQ_XzGr9/s410/80853.png" group-title="🔹Sports",Sports Extra
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgV46sfNRDKhvq6v8GlU3uBTbD5ErfBxBrIk7sEWNKDKnD0Mgq43zGmZcfDQerQFQd2sNB8LzqMbisa6aT6Pg1bFe_9jH1IZmeEIVlysKQAr83npEbQitlFmi9uHfMkOWSB-1dps3uEWPI13wP8NY4jTmU8AqkOgaWhzMTkEX6e_kQyiCMbos_3uQ_XzGr9/s410/80853.png" group-title="🔹Sports",Sport Extra
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://saruman1.tharen001.cfd/sextra/usergenq8eo0q.m3u8
@@ -2680,33 +2679,22 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2601/default_primary.mpd
 #EXTINF:-1 group-title="VijuSport" tvg-logo="https://i.postimg.cc/j2Pg6n55/Viju-Sport-logo-svg.png" group-title="🔹Sports",Viju+ Sport http://185.78.112.47:8077/ViasatSportHD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KY5Gh83T/Prima-Sport1.png" group-title="🔹Sports",Prima Sport 1
-#EXTVLCOPT:http-origin=https://canale-tv.net
-#EXTVLCOPT:http-referrer=https://canale-tv.net/
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://dokagents.site/live/pr1/mono.m3u8
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/pr1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fRJqh23F/Prima-Sport2.png" group-title="🔹Sports",Prima Sport 2
-#EXTVLCOPT:http-origin=https://dokagents.site
-#EXTVLCOPT:http-referrer=https://dokagents.site/
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://dokagents.site/live/pr2/mono.m3u8
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/pr2/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJJWVfGz/Prima-Sport3.png" group-title="🔹Sports",Prima Sport 3
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://dokagents.site/live/pr3/mono.m3u8
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/pr3/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/P5QW91yP/Prima-Sport4.png" group-title="🔹Sports",Prima Sport 4
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://dokagents.site/live/pr4/mono.m3u8
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/pr4/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wvGZNCsh/Prima-Sport5.png" group-title="🔹Sports",Prima Sport 5
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://dokagents.site/live/pr5/mono.m3u8
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/pr5/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J087fHPG/Prima4k.png" group-title="🔹Sports",Prima 4K
-#EXTVLCOPT:http-referrer=https://canale-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://rundle.tv/api.php?src=https://xn--p3t879b.store/prima4kk/tracks-v1a1/mono.m3u8
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/prima4kk/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CK66xJLW/Ppv1.png" group-title="🔹Sports",Prima PPV 1
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
