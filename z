@@ -4269,7 +4269,9 @@ https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 https://cdn17.fntvchannel.com/v1/master/02eeb1726c343dc9c30c32e93dee82013e157021/ClassicRock-Channel-Plex/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageMusic" tvg-logo="https://i.postimg.cc/8C0W18zc/VANTAGE-MUSIC.png" group-title="🔹Music",Vantage Music
-https://cdn-non-eu.lulzy.eu/vmusic_stream/main_stream.m3u8
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=vantage-music&i=3
 
 #EXTINF:-1 tvg-id="TotalMusic" tvg-logo="https://i.postimg.cc/vTzZdtRQ/Totalmusic-Main-Logo.png" group-title="🔹Music",Total Music 2000s
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
