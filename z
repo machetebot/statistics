@@ -3366,6 +3366,10 @@ https://d1d726ny1vain2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTVLCOPT:http-referrer=https://dens.tv/
 https://op-flashcon-digdayahd-1.dens.tv/h/h18/index.m3u8?app_type=web&userid=lite&chname=My_Cinema_Europe_HD
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw4MMwRm4qfF8SNy3ccmbqLcsZmUlVmKBf5ar6pnONx6VU6C-bLO6vvI35tvNORdyq09PeYEhqkMger0Ic2PoN-9Zb8Z8TdjateSvZAXs-In4pS1GexHnqKUcEWe6WLELWWCFhULtoi9A7fuv0JxrhItocQk1LSN4YBWfWpmGCN5MwBPRNUz2EwYKrydPL/s1600/91610.png" group-title="🔹Movies",Film Mania
+#EXTVLCOPT:http-referrer=https://dens.tv/
+https://sporio.tv/api/proxy?url=https://dokagents.site/live/filmmania/mono.m3u8
+
 #EXTINF:-1 tvg-id="ionplus.us" tvg-logo="https://i.postimg.cc/prNFcBVq/Ion-Plus-2024-svg.png" group-title="🔹Movies", ION Plus
 https://9c428b4b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX0lvblBsdXNfSExT/playlist.m3u8?ads.wurl_channel=1037
 
@@ -4829,6 +4833,9 @@ https://linear-1312.frequency.stream/dist/stirr/1312/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ReelLife" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDo_CKKoELNO7UTp7fXd8L9lJRYwr4o0cq0TAFZO6FuQiRp4dFOTUVV75xSxFtXQbH3TlsKbcq-grcFTyUBFCsnX2aoxJActx-LgPpDS_zp35Geq6-d45YQMaPhfuLwUrZ4sVX9IM0k9SL_3_3Q6uq9Zf-_qhSNRW3QfoL1Cug8f9fEsNOhyphenhyphenFohQb_v0vG/s1600/91546.png" group-title="🔹Outdoors",Reel Life
 https://fl31.moveonjoy.com/WORLD_FISHING_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="ItalianFishingTV.it@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRDHZgFw4BapDwn-p_9RlPRgZNNcNcaoOLlvR0zbPeuItgy44j59XAkuoAHm_FxFhdYOhA7jW0UIvokyjkvzt5IFeBYLcGURcN5mlfL3-GSrv_HVWcO2W3h842w4sSzJ9wvt2WZ2urGHHngJ6hkl-zMf1BCUtaeDthy__k4URwZCPEIMbWmLjs7j2Fx56V/s1600/91619.png" group-title="🔹Outdoors",Italian Fishing TV
+https://fms.premio.link/fishingtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GoneFishing" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizyDEhmLcxVE35yuNLxOWK64AlHwdDEGUZLsnNc8M8bGNWluMG2j8HahXcfp0sT9lxk3Zu_1pY8QbLnDHoXRq00JS4_OHmtdGH1AF4V5GkIu7SpfuDhjABZNJmOivgMb5YRTe2Sqe3kaaeNTiVnsK-IaPJKv4SmOplSysMuygPD-xxrzExwMDgZ-Q2aJiT/s1600/73222.png" group-title="🔹Outdoors",Gone Fishing TV
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68645d7719cc2e163e38d163.m3u8?includeAllStreams=1&X-Plex-Product=Plex+Mediaverse&X-Plex-Token=uFRHRmfLnZMtBZyNdCzm
