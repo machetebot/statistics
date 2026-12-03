@@ -3840,6 +3840,11 @@ https://a-cdn.klowdtv.com/live2/countrytv_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="americancountrynetwork.us" tvg-logo="https://i.postimg.cc/rsJPtbQX/ACN.png" group-title="🔹Music",American Country Network
 https://amg16902-amg16902c1-lightcast-worldwide-2931.playouts.now.amagi.tv/playlist/amg16902-americancountrynetworkfast-acnota-lightcastworldwide/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSu2z_ReDol8eryhGa1FRv4HHcBDM_a7mVwEvrj_ohTvYA3Seic_Rq2T45CHqz29V6mR-qccW_vd0RzdEVd94EnSgzRkRsMBW91gfG0dXaWZ9gJ3NRxriZTGySxbWUkeRCUKTBMO5KK6R12UeJMsQMh52rWCSTGZMANd1pzmDn0i1jzuLhfHjlFoKZivMO/s1000/80979.png" group-title="🔹Music",MTV Rocks
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=mtv-rocks
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Fs5KsKXX/Surf-Roots-TV.png" group-title="🔹Music",Surf Roots
 #EXTVLCOPT:http-referrer=https://surfroots.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
@@ -4238,11 +4243,6 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/mas
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/NF153XxQ/Rock-Now.jpg" group-title="🔹Music",Now 90's
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSu2z_ReDol8eryhGa1FRv4HHcBDM_a7mVwEvrj_ohTvYA3Seic_Rq2T45CHqz29V6mR-qccW_vd0RzdEVd94EnSgzRkRsMBW91gfG0dXaWZ9gJ3NRxriZTGySxbWUkeRCUKTBMO5KK6R12UeJMsQMh52rWCSTGZMANd1pzmDn0i1jzuLhfHjlFoKZivMO/s1000/80979.png" group-title="🔹Music",MTV Rocks
-#EXTVLCOPT:http-referrer=https://tvizle.tr/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://tvizle.tr/api/yayin?c=mtv-rocks
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/VktW7FCQ/VRetro-Rock.png" group-title="🔹Music",Vevo Retro Rock
 https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8
