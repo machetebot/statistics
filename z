@@ -4023,6 +4023,11 @@ https://tvizle.tr/api/yayin?c=v2beat-tv-uk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/manifest.mpd
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj280qy4hdTvWd91h3VwkA1FyKDLdqW30XBw4FXRPxW7r3H6hVUyoSOXxbMvqYFJe5M5O038fFwyBbZMDkgWxjMU4IrgUdw6JFWEhHzhvU-3KRrhrg34aQnO_IRrgAeoOUhYKSU_IJ1kH1LCSrYLQqKV1ilIGr3sAQ9QE9J8-y5CLemQG2EpgOR0oN0Jhgg/s1600/91690.png" group-title="🔹Music",Mi Musica Reggaeton
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=mi-musica-reggaeton
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FzYs2fdY/TVONE-Nicaragua.png" group-title="🔹Music",TVOne Nicaragua
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://hdbox.chunklistv.com/live?stream=tvone
