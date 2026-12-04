@@ -3861,9 +3861,14 @@ https://livechannel.mdc.akamaized.net/stitch/livechannel/1314/master.m3u8?channe
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTzh3PEJiK4Tbpik2bwlodek6QYPKHomadjtMVFSq_bu4cMi4Tl0vgKMd0nHAMx747D1RWSoguuVIIdWbUtaR-ppZeHtRzKFMEhF1hmcdAipKerAXB6Xl3DhPlyP8rTccqW9gH_R2dmX-nXusKyzYBEeSpOV6wc1psU6_L4y79DsR8axCye3pjOQ6KIBZd/s1600/91637.png" group-title="🔹Music",1 Harmony Reggae
 https://1harmonyreggaetv.com/media/f68f4bf9-84c4-401e-8cd2-8e9e059570e4.mp4
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwUuVYPbF79cwf19lb1OhnUnCl-YdAHYKW9l6XrJzmfjO50nL03BVybiPSuHrINO0EVKrmXw-3MvNGqs0jnZoFmqesLcxPfGR9Dh8fFcHTaZo-cX23HobeOaVa88zaQOpzd6kydCtHrA-LRligEprC_uEWFHBZYl8IL-eOGHVA63koKe2mgAm1pHv4Dvj/s1600/91516.png" group-title="🔹Music",89A Radio Rock
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://24463.live.streamtheworld.com/RADIO_89FM_ADP.aac?dist=site-89fm&_t=1794321195210
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwUuVYPbF79cwf19lb1OhnUnCl-YdAHYKW9l6XrJzmfjO50nL03BVybiPSuHrINO0EVKrmXw-3MvNGqs0jnZoFmqesLcxPfGR9Dh8fFcHTaZo-cX23HobeOaVa88zaQOpzd6kydCtHrA-LRligEprC_uEWFHBZYl8IL-eOGHVA63koKe2mgAm1pHv4Dvj/s1600/91516.png" group-title="🔹Music",89a Radio Rock
+#EXTVLCOPT:http-referrer=https://www.dailymotion.com/
+#EXTVLCOPT:http-origin=https://www.dailymotion.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dailymotion.com/|referrer=https://www.dailymotion.com/|Origin=https://www.dailymotion.com|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://www.dailymotion.com/","referrer":"https://www.dailymotion.com/","Origin":"https://www.dailymotion.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(9swZE2B-Ic94FcJ5lp1CyVRAaBd-6P27cjVipbcqb_RPVqnLLeBPG_EQu5UyoQGRjnBJ3st_qJ5EGkCenVwYgCSijLUF_mrkJB_LBK8sCgsPw9IVsxBoPBjeRqyXXgyJo8sHPkSxV-Xn7okav1h46JflV3NfGor8DIrbjUm9v85d0lIe4f-wMWzEgOKiX62TUBYvtLSD83bffjwG__rC-w)/cloud/003/3/x7wjrui/d/live-h264-480.m3u8#cell=lcf2-eu-north-1a
+#https://24463.live.streamtheworld.com/RADIO_89FM_ADP.aac?dist=site-89fm&_t=1794321195210
 
 #EXTINF:-1 tvg-id="538.nl" tvg-logo="https://i.postimg.cc/dQWHzr1p/538TV.png" group-title="🔹Music",538
 https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8
