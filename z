@@ -3994,6 +3994,11 @@ https://tvizle.tr/api/yayin?c=magic-tv
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC6BTzE2gp7vLbSZlPOWA5WsoXaD-TpV21j6nG3cqoBZQpW1Bc8Bo6I0KufHk3aCNZJGHFGev5sPLsoYJn-DeQ7dI7-EwNd-Ba-_72uRkWU4TkcEjSSCt3TOGK9ikZENMwoe4Q75EOlEs0yqffad08W2SOCQUq6WKYOTIgxVPjZrHUNbObmNgIl3tuegjL/s1600/91633.png" group-title="🔹Music",Kiss Kiss TV
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg941-SHq9EEBPTtaT8k6IniIxmsBldok8ju0Crk6B60MGlJwZGWUEkbge6B6TbuhfSv2tuZlvQJjq6qy79EX0fynFJfx3QWKXhAEe_Ip4buiBvRV3VAh-xFxR9MN89bjdSWObdEig02u581Dw-6DzKFCNFSVkpIzAXMmo9S07eXuoIdA_6G0nm25HGHEm/s1600/91692.png" group-title="🔹Music",Megogo Music
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=megogo-music
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAWA_e4IyCFyMEA1zFdjukHe8hx5WBaCBUTHWOQCQ4SURBEnKonKyeG1hWr8rnELo6x2x3DLaHysCLTv89S6D37TYVjjZ0krUDCVxuE0d1z-Lvp87Bn_q-jljA1VfR22Ylyaqd5Mts1cSl1csSAxyEdGky2wOiFvzBK7n_i2HoZ0VFN9VFV6ckDwOs5sAN/s216/81203.png" group-title="🔹Music",Audiokiss
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
