@@ -3911,6 +3911,11 @@ https://iptv.prosto.tv/ch132/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/QdpHY0R1/Vintage-Music.png" group-title="🔹Music",Vintage Music
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigqL128Jnq31vskOQMqk52bm1DWHGR97sA3rR174xbMNlw_gFznCwM0x8hlYIeEWkXqLUQ2r1fvwPO5skyt8sVzKQOgG2XvtlticT0jcjPi57AJZRdX_QU11t22fG8K2UjDCv2UivTweb4UDmC0Io5dtd6viRvX43djeArMPSv1W64YvQn3aWMZ-K6c28b/s1600/91685.png" group-title="🔹Music",Mi Musica Romantica
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=mi-musica-romantica
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC599CYGifkcNYzPDdrWnqDL7nidShIlrDxJTN8kQpLiithMAOImwzRHvU_0XkMhCjabinBDYhJr8WMNFXYfPfqXNRc6aDoBZV9Nwi-PJX5b3-WOxAfVw7xFoCXM6ZNehpiA9MMoFoHBzkkUL8neIZMdn-Gg5LPABWxRidLDurP_TYnNWIgRBNrzOwCzL/s768/87449.png" group-title="🔹Music",Wox TV
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
