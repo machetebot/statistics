@@ -2370,6 +2370,14 @@ https://streams2.sofast.tv/WiseM3U8_18/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRRRb2RnvPtEBE2zWK0saMz3lQarkS-GaqmjEFdZAHRMbHASwa5bc1DdYJn-VfBY2qeCwjO_hZSPDos_cXRfIZm_GC7PZJYvWgqNStHZROzNHvQar9I0SuKgjXmZqrekpN5nA18B7tS32n7rK2RXC3w5v1gpCnP8vDm8GxcoNzofvSdH5mCiIcOFZpHcJM/s676/80838.png" group-title="🔹Sports",World Billiards
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/4/44/World_Billiards_logo.svg/1920px-World_Billiards_logo.svg.png" group-title="🔹Sports",World Billiards (Korea)
+#EXTVLCOPT:http-referrer=https://tvivu.com/
+#EXTVLCOPT:http-origin=https://tvivu.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvivu.com/|referrer=https://tvivu.com/|Origin=https://tvivu.com|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvivu.com/","referrer":"https://tvivu.com/","Origin":"https://tvivu.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://srv1.pxfy.dev/?u=4XJpAKrCpqtFIOM5tKqWqQwv6as0tO3u9Lifu-gcGjDH4Ym0iF6QyDurvnBulXlGM9gaTwa08y_1L56d_eI&exp=1796477128&sig=ae908f55ff0478075b238c93794428e9e619ad8df8de0b852d5addf370abe8bb
+
 #EXTINF:-1 tvg-id="KOZOOM.TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWztSCU567MRhNbFuSgHXJkugu9VrkieXoVarBggZfChMdJkMDoaKkRZMKzCNuSVnaAYu0D0dyl2TzLy31KgmqaI3AnjzgIrtEpIadkSak3lVRMPCkbOl01GtErpPgbXLcmcuKv5GBsX8XGcSJ5vRmyiLzTx13NjR5cumYAjETxZi1uQhdgoC2BV059Fw3/s207/80845.png" group-title="🔹Sports",Kozoom TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
