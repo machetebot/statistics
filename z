@@ -5042,10 +5042,14 @@ https://tvizle.tr/api/yayin?c=pbs-kids-alaska
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=cartoon-network-us
 
-#EXTINF:-1 tvg-id="SouthPark.us"" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil9dYyCMtZYMy4yh_UuN0goMuQ14ft0_ZkVlxUWSGWIyX31E8ZYB53VxBskJnW6Qifxx2SR6wX1gJlVsYM6JcAseQl0cyYaoJa3BGcIGAQuY78_7MgOqr5x0EJeqbs-8S7WF5TbjOObidB7V3Cc_3oWaSQ8Sw0H7wZaZevHUV0FQXlCTzvahPifsom0sVc/s1600/90761.png" group-title="🔹Kids",Forever Kids
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil9dYyCMtZYMy4yh_UuN0goMuQ14ft0_ZkVlxUWSGWIyX31E8ZYB53VxBskJnW6Qifxx2SR6wX1gJlVsYM6JcAseQl0cyYaoJa3BGcIGAQuY78_7MgOqr5x0EJeqbs-8S7WF5TbjOObidB7V3Cc_3oWaSQ8Sw0H7wZaZevHUV0FQXlCTzvahPifsom0sVc/s1600/90761.png" group-title="🔹Kids",Forever Kids
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=forever-kids
+
+
+#EXTINF:-1 tvg-id="Pop" tvg-name="Pop" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVAuEOHCYgo83oh2v0Bqjr1qo2xEXc2BkohAhGF4HngRIrEv5i7tC5osueI64xZ6gIzuBcnz3y14YrxxjKlolpO3yiyQ8ZVvKGhPISDbDyXK6s24z-AWwr3b5WRI5f4n1sztXwtrSJXf4z_pe7HAWQL4r5Z9rIoHOO4kw44uSTmQdyJwJDTwHqDWKkrXMe/s200/80877.png" group-title="🔹Kids",Pop
+https://amg01753-amg01753c6-samsung-au-6678.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjER0381V34Ib9OHYvO-WbZB1EGHR68s3uPCGpjGg1us6hFSj3n9KqL0KpDoAusNve9Yq8cbgu1JHdl69KXBUKhng9KJh6-Hu4jQa1pWo3o0UnFOAGoDXsd7B9QaqIg4PmGr6tpkZcl9mwSUZ0DNLLZJVxJUTm6PUTKPZjYpfiprtM6fUz9O0c-15-jp7gu/s1920/81336.png" group-title="🔹Kids",Cartoonito
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
@@ -5128,9 +5132,6 @@ https://d34o9l4449wcay.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:-1 tvg-id="BOOMERANG" tvg-name="BOOMERANG" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-XZfTGp0duGBBFJrat_758zvOB_mNQMjbGuSFQfNo744OWoSYmh0MI2XqJos-boyu4IDeTm4c1HaO7cMcYZA1ur5MjKG70tkvy5SPpkTmFj5PWnXQZKcGJ6SX9xewNE2LivuS-8CN9Wo-kJdkYVGhGmdJa147HTiiSQ2lJOGTNaJEO4-922a0Rvcqf5Yc/s250/80875.png" group-title="🔹Kids",BOOMERANG
 http://206.212.242.21:8080/live/4yNXhET6j/4992732590/22563.m3u8
-
-#EXTINF:-1 tvg-id="Pop" tvg-name="Pop" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVAuEOHCYgo83oh2v0Bqjr1qo2xEXc2BkohAhGF4HngRIrEv5i7tC5osueI64xZ6gIzuBcnz3y14YrxxjKlolpO3yiyQ8ZVvKGhPISDbDyXK6s24z-AWwr3b5WRI5f4n1sztXwtrSJXf4z_pe7HAWQL4r5Z9rIoHOO4kw44uSTmQdyJwJDTwHqDWKkrXMe/s200/80877.png" group-title="🔹Kids",Pop
-https://amg01753-amg01753c6-samsung-au-6678.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPhLkCwOhQKMVPjk9Dc7M25EQDYpSIgeBx67wNYF0zw3q3bmtGKdTp-PRpSf2iye2jVzdkJ8bTNcToN-ByRRqWdBIqeVgzDfehlx09XmAvWa1YPUNSiajVlnpMYzWHfaFyD5XVseDuvvkXo-SFdorFpMSFaEJux1mzSZgO3yd4JAWmWgpfIRzC0TOqNzeo/s657/90671.png" group-title="🔹Radio",Toonami Radio
 http://api.toonamiaftermath.com:3000/radio/playlist.m3u8
