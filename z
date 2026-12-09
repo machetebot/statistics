@@ -2184,11 +2184,13 @@ https://3432e021b91043f0814aa9d377c401d2.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_pO9VHbepFM3OZrkHqKKeOeo5DQRBtenJPReEu2lbFa-xUxMM6sjo_olipOSsoFXDxEmUs1JyYYvQFKLUXFpcij5KeFeoqfZIVzhMHwbTDEdMARQxxjscCGwONxWaoQB9HifCQUu4Qp2H1Z2_6HeCy3cLLiuLioMoC4478dYTw1nii6TIEaohSQFkGBGo/s1600/91196.png" group-title="🔹Sports",World of FreeSports
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-freesportsinc-sportstribal/playlist.m3u8?channel_name=World+of+Freesports&content_genre=BMX%2CMTB%2CSkiing%2CSnow+Sports%2CSport%2CSurfing&ic=IAB17%2CIAB17-21%2CIAB17-35%2CIAB17-36%2CIAB17-37&rating=PG&language=US&coppa=0&content_livestream=1&us_privacy=1NYN&gdpr=0&gdpr_consent=0&cb=1795734567270820&ua=Mozilla%2F5.0+%28Linux%3B+Android+17%3B+Pixel+10+Pro+XL%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F158.0.8127.46+Mobile+Safari%2F537.36&ip=1.43.51.209&dnt=1&app_name=Free+Live+Sports&app_bundle=freelivesports.tv&app_store_url=&ifa_type=dpid&did=d840c9e97a3f056778512201320c5f5c&lmt=1
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVcpdf72ssSBGGJ87omcGKvBlk3lg3nerKtaG7600xQ8KruWfYGzW2Nnlt2LIwzSHbk95H1Pmhcisn-3UWIfMwRp4cs0heNEq9ThVd9hyphenhyphenzieX2FnpRMO6mztRxcJnUnS2g9oZfUbmdw-Qff6GDqXwAIYFZlNtvLLKkkWoYeqrJZDCNMrja2qbH7XHYByK0/s1600/91138.png" group-title="🔹Sports",Extreme Sports
-#EXTVLCOPT:http-origin=https://cdntvmedia.com/
-#EXTVLCOPT:http-referrer=https://cdntvmedia.com/sports/extreme-sports.php?sp=5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://tvcdnpotok.com/km-_Jg3kuxkWREqbHKnEpA/2032/1795714738/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVcpdf72ssSBGGJ87omcGKvBlk3lg3nerKtaG7600xQ8KruWfYGzW2Nnlt2LIwzSHbk95H1Pmhcisn-3UWIfMwRp4cs0heNEq9ThVd9hyphenhyphenzieX2FnpRMO6mztRxcJnUnS2g9oZfUbmdw-Qff6GDqXwAIYFZlNtvLLKkkWoYeqrJZDCNMrja2qbH7XHYByK0/s1600/91138.png" group-title="🔹Sports",
+#EXTVLCOPT:http-referrer=https://tvcdnpotok.com/
+#EXTVLCOPT:http-origin=https://tvcdnpotok.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvcdnpotok.com/|referrer=https://tvcdnpotok.com/|Origin=https://tvcdnpotok.com|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvcdnpotok.com/","referrer":"https://tvcdnpotok.com/","Origin":"https://tvcdnpotok.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvcdnpotok.com/MrwaEabXIRJrlyY8hVRT3g/2032/1796804963/index.m3u8 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSsjLqmLCP-qIBLJqclXNAJBzWvb1F1xdrZCWbQEp5N-ixCDkzIKIlXs34u6Mp3Ir_hOPUuwzHioNf8ONpZxGOUiqvPkrOHPUF3LVeSs0KrVApqU_z_8GOgJh0F-5-kRKTMKCVoju8LtA05le3ddiJ7ctazHaVMkT4UAvjUuMqv2ob0s_nmm6UG3ERZAPK/s877/80719.png" ch-number="" group-title="🔹Sports",One Championship TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4922,7 +4924,12 @@ https://3100d8a6ad764beb9da3c6ebf285ba1b.mediatailor.us-west-2.amazonaws.com/v1/
 https://a1a41a9beb9342598598b5f6dd94fb56.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1016-ASN-FREELIVESPORTS/mt/freelivesports/1016/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3wNp2QSZ/Ohota-i-rybalka.png" group-title="🔹Outdoors",Охота и рыбалка
-http://rodnoetv.com/tv/000002510/mono.m3u8
+#EXTVLCOPT:http-referrer=https://tvcdnpotok.com/
+#EXTVLCOPT:http-origin=https://tvcdnpotok.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvcdnpotok.com/|referrer=https://tvcdnpotok.com/|Origin=https://tvcdnpotok.com|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvcdnpotok.com/","referrer":"https://tvcdnpotok.com/","Origin":"https://tvcdnpotok.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvcdnpotok.com/QW_oE6l6vyxg-wxDOfyssA/538/1796803116/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/wjdR7pHT/Ohotnik-i-rybolov.png" group-title="🔹Outdoors",Охотник и рыболов
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
