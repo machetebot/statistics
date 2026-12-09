@@ -3769,7 +3769,7 @@ https://thor1.syndula1.cfd/schi2/usergendxj85trnd.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xd38W0X3/Bizarro-TV.png" group-title="🔹Movies",Bizzarro Movies
 https://af43eb9a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pdF9CaXp6YXJyb01vdmllcy0xX0hMUw/playlist.m3u8?ads.wurl_channel=607&ads.wurl_name=BizzarroMovies&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1nhrieDzoi2Y-arkggrr4f76ZsGf50OTijUUKggG8_xRRJHi9O0a9gDOL01oqfSVql36UQPn71ZsXEEbIv6C5QIZUnIRiucgG1wFuIr2_hB6awdvgriCvxR0h0rBnyNJrTbblhRuroeO1kveIGJGO5UWFTZKyUuyW8NdC1BkVec6L0i76riz8wUDtiaOY/s1600/91748.png" group-title="🔹Entertainment",Forge In Fire
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1nhrieDzoi2Y-arkggrr4f76ZsGf50OTijUUKggG8_xRRJHi9O0a9gDOL01oqfSVql36UQPn71ZsXEEbIv6C5QIZUnIRiucgG1wFuIr2_hB6awdvgriCvxR0h0rBnyNJrTbblhRuroeO1kveIGJGO5UWFTZKyUuyW8NdC1BkVec6L0i76riz8wUDtiaOY/s1600/91748.png" group-title="🔹Entertainment",Forged In Fire
 https://sporio.tv/api/proxy?url=https://pb-7zbm16kmdn8iw.akamaized.net/v1/aenetworks_forgedinfire_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtBQmvReJyzK82GBoU4zN3yYuxErmbZkvQ4DLcOBFWBBttnfXershFvBs_CpLUB7KMZu6oED0pWe59UH1W6PmPwDaJnTxzB0ejAZFGI30sLwOlKdR9Y8oD_l8T4KVlNc9whDaqFXNigh6x5Y0VyqvaaHtfrmeQ-XzryY9znrpgwo2YtpOfIVxXJsHWPqNk/s1600/91729.png" group-title="🔹Entertainment",Pawn Stars
@@ -5053,7 +5053,11 @@ https://tvizle.tr/api/yayin?c=south-park
 #EXTINF:-1 tvg-id="BabySharkTV.us@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge-waFG-srs7sycJYfmnEbXTfXPLOYEhlwMDtkAvWzFzLC-7R0yJ26ils0U3IxTp29Ro9B57JIrEKSQ81dxQDbOF1DqLAWdzok2molixx3tER4pa1l5r1N4UC5b69JbgDLxXfMrA1TQ4-Wltgb5XJmLDT9njidYfbNB7YZLh2BG86RxrfW4EJcMvpOg9_N/s508/87448.png" group-title="🔹Kids",Baby Shark TV
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BabySharkTV.us@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic2V-LUpNKn9HdWVnVagTWHubi8EfSTJpcgVpvOf6udwYV404FP0tL9T3paRJm3_BqLrWEH4yKmFT8hZRB2V2HE9VUkoOESHZH4fyxZqJL0sDNZ47nQq6gEXTcIEB7a2nqFiyRdX3-b3tzIJdZr4zWRuPBFVHSIklIzQkOmKScrX6Asdmc3liQBWQzkpOt/s1600/91716.png" group-title="🔹Kids",Kiddo
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDvwr8TwMy-AkMuvZ2Nm-1Stm8owI4oT7ejJmunooYkLCMi_W-PA2n0lOTf8xoGYjWQSjbJZy4sTnmMnA9YgvLdQA_NdniiMiQ7sU51vELiq38RAUZYw9PPcsEQHQSaxCDz1G71QCf9XCtf_0e6nHZcBICvun7cBf7BXg2wjNS67bxex6XHAcf2LPyfmLf/s1600/91751.png" group-title="🔹Kids",Hooray Rhymes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://sporio.tv/api/proxy?url=https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ec031d1f-2217-4dd0-9c8a-ca8f00a8c31f/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic2V-LUpNKn9HdWVnVagTWHubi8EfSTJpcgVpvOf6udwYV404FP0tL9T3paRJm3_BqLrWEH4yKmFT8hZRB2V2HE9VUkoOESHZH4fyxZqJL0sDNZ47nQq6gEXTcIEB7a2nqFiyRdX3-b3tzIJdZr4zWRuPBFVHSIklIzQkOmKScrX6Asdmc3liQBWQzkpOt/s1600/91716.png" group-title="🔹Kids",Kiddo
 https://hls.showfer.com/out/9oqXZ-h264/v4.m3u8
 
 #EXTINF:-1 tvg-id="Teletubbies.uk" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNO3kQm3QkwaTihRNczSif_oVRUptMrMbIgFJoVxOsUuNa97fpUfzVYVO-U_IvQj337yNCL2Rigsckz0SXdNGUJhBcY7e0vXHvnQJ774AGwWdtO2vfvxZbMGCsmDZlJO7R5pxtP7uTvui1JwVQv7gu7z5T9khodIWSaEep7IX47LZHgpBvDfsApDdo8tsJ/s1231/85951.png" group-title="🔹Kids",Teletubbies
@@ -5066,7 +5070,7 @@ https://tvizle.tr/api/yayin?c=teletubbies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=happykids
 
-#EXTINF:-1 tvg-id="HappyKids.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTKYJQZTHROHTaI0PewtEnUkXQin6FFHIoTGAlLA0FC6siRTTG_Milf2OpwmYBU67_KcCXj9VvUxuTfql08Mv9aDfZVlW6qanm_no4fkaLDuesUpaDB564S0WR30BFpXx1H8LKzsmK76S9T1aB-ks1xq_wGImUKDmnbzrf6zvHpjLykjym5UnZlPPTFI7p/s340/87457.png" group-title="🔹Kids",PBS Kids
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTKYJQZTHROHTaI0PewtEnUkXQin6FFHIoTGAlLA0FC6siRTTG_Milf2OpwmYBU67_KcCXj9VvUxuTfql08Mv9aDfZVlW6qanm_no4fkaLDuesUpaDB564S0WR30BFpXx1H8LKzsmK76S9T1aB-ks1xq_wGImUKDmnbzrf6zvHpjLykjym5UnZlPPTFI7p/s340/87457.png" group-title="🔹Kids",PBS Kids
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=pbs-kids-alaska
