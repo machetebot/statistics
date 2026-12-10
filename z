@@ -3824,6 +3824,9 @@ https://zharlzzz.short.gy/4L6nhb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtrAhJaN1zCL19lInvP_PtQoFO0hbpDlpg1_OzNBkI-6-W7gp4GPUzrUJMn4c5VntIz4OJXmr0Og85wisbfPFjxVVRJu3p0QjXazWBUQCVnkBGHsaV7IZYzE6P8bVMDZhErt85lvQspUNToa6s7iAsgvl-m6QnGhicELVNRScMX76AnMP-f39d1Q80OnCv/s1600/91780.png" group-title="🔹Entertainment",Fear Factor
+https://sporio.tv/api/proxy?url=https://amg00627-amg00627c24-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00627-banijaygroup-fearfactor-vizious/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEireVETsuNhiGbKtwcGXWcMKGICakNoZnbEpRN6OPhI1V649t2kXlQpdHxCkwnKRw2S8vQeKnyp5fGh03I4r-_wto3E2rXcADEtACamWnqCh7D7ino89k2mhrbSGjsBhPewowEf_s1Nw-wNVWU__MqjzuVCr48kZ-aNWW7BXJZSm4MvgLKP_ol3r5Rt7ijN/s1600/90672.webp" group-title="🔹Entertainment",Deal or No Deal
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
@@ -4988,6 +4991,26 @@ https://d3f4oii5n0oeqi.cloudfront.net/11701/88884648/hls/master.m3u8?ads._fw_app
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/10-masterchef.m3u8
+
+#EXTINF:-1 channel-id="" tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS_h0KVd4kU7NW-D_8HtrbnSBU1sJ49oKF64mpTDvMATVjqvGJJi_uMQWsUE6zwhxHE6oBEd-a0Ir_XrWlLURJgmj7HRk9H00QSE9mY9OEINjgpr38DdxVqjvi8S-gI0iLZMU5WfPmvrsqFjKNZ78rw3FwZrToijLhu2OBhJEwvjL998v5gQ40PBb5F6Vh/s1600/91782.png" group-title="🔹Kitchen Show",Food Network: Chef vs. Chef
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://sporio.tv/api/proxy?url=https://amg00136-wbd-amg00136c78-vizio-us-9381.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 channel-id="" tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS_h0KVd4kU7NW-D_8HtrbnSBU1sJ49oKF64mpTDvMATVjqvGJJi_uMQWsUE6zwhxHE6oBEd-a0Ir_XrWlLURJgmj7HRk9H00QSE9mY9OEINjgpr38DdxVqjvi8S-gI0iLZMU5WfPmvrsqFjKNZ78rw3FwZrToijLhu2OBhJEwvjL998v5gQ40PBb5F6Vh/s1600/91782.png" group-title="🔹Kitchen Show",Food Network: Home Cooking
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://sporio.tv/api/proxy?url=https://amg00136-wbd-amg00136c79-vizio-us-9382.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 channel-id="" tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS_h0KVd4kU7NW-D_8HtrbnSBU1sJ49oKF64mpTDvMATVjqvGJJi_uMQWsUE6zwhxHE6oBEd-a0Ir_XrWlLURJgmj7HRk9H00QSE9mY9OEINjgpr38DdxVqjvi8S-gI0iLZMU5WfPmvrsqFjKNZ78rw3FwZrToijLhu2OBhJEwvjL998v5gQ40PBb5F6Vh/s1600/91782.png" group-title="🔹Kitchen Show",Food Network: Delicious Eats
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://sporio.tv/api/proxy?url=https://amg00136-wbd-amg00136c80-vizio-us-9384.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 channel-id="" tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS_h0KVd4kU7NW-D_8HtrbnSBU1sJ49oKF64mpTDvMATVjqvGJJi_uMQWsUE6zwhxHE6oBEd-a0Ir_XrWlLURJgmj7HRk9H00QSE9mY9OEINjgpr38DdxVqjvi8S-gI0iLZMU5WfPmvrsqFjKNZ78rw3FwZrToijLhu2OBhJEwvjL998v5gQ40PBb5F6Vh/s1600/91782.png" group-title="🔹Kitchen Show",Food Network: Best of Bobby Flay
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://sporio.tv/api/proxy?url=https://amg00136-wbd-amg00136c81-vizio-us-9385.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 channel-id="mjh-kitchennightmares-fast" tvg-id="mjh-kitchennightmares-fast" tvg-logo="https://i.mjh.nz/.images/auto-kitchennightmares-fast-ba1ad2.png" group-title="🔹Kitchen Show" , Kitchen Nightmares
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
