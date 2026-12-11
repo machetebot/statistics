@@ -2088,15 +2088,29 @@ https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://get.perfecttv.net/astro_10802.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=lovenature
 
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ4OzqBDEdaWLklNhyvYOVsA8paMT_RmkXrKVE24cwlqdLNGkjrz3qKB0wH4-SCaIwlh99zNhXaG_m2bTojx3Z-am_mhA_W_ghug4Exw0y3r4rV2RRDr93wvYeuHRPD5MOZ6178-fXJklsSRzAmVCv4-s1rjvipMHtj_W_1H2thNM2DXi8J3QvXdIsbsRC/s1600/91607.png" group-title="🔹Documentaries",Digi World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/digiworld/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ4OzqBDEdaWLklNhyvYOVsA8paMT_RmkXrKVE24cwlqdLNGkjrz3qKB0wH4-SCaIwlh99zNhXaG_m2bTojx3Z-am_mhA_W_ghug4Exw0y3r4rV2RRDr93wvYeuHRPD5MOZ6178-fXJklsSRzAmVCv4-s1rjvipMHtj_W_1H2thNM2DXi8J3QvXdIsbsRC/s1600/91607.png" group-title="🔹Documentaries", Digi World
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://dokagents.site/live/digiworld/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kM8xQBnQ/Digi-Animal-World-(2012-n-v-).webp" group-title="🔹Documentaries",Digi Animal World
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/digianimalw/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5JN7JMO6bIsZlSSIqMYsC_HUjD3ChVwyMomZmrG8xroqz9L77O0QSScnyFfaehg4h0rVf9L9GRT5mOhGJ7rvKy0Z8iEgbwG1jzapOMg3poVTdGU-uo1c09oE7LP5sPUVcygus6nj20N9_YY7W31QXeVqdpSFrjyxMYgGD-56J4SfK57TMIXi3obzSMinw/s1600/91793.png" group-title="🔹Documentaries", Digi Animal World
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+ https://dokagents.site/live/digianimalw/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY6YJqd8F7MhoFWnC_tCwWatt_wbStF9iYtImKHmcg0vB3uPQOifJj7Xua9pG0s8jHVmKbw0_sJ_xrE5s6zF9Cz4aBmRmbSUXfEE7Smkgtair6h6vhjUAoui7ksOxGkrrsITEJ0uBoMjJ1xK2QzBbOW1t-E2AlKAJSCJQSKVchHv7w9oLpwn6iJXuIXsgq/s1600/91604.png" group-title="🔹Documentaries",Digi Life
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/digilife/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY6YJqd8F7MhoFWnC_tCwWatt_wbStF9iYtImKHmcg0vB3uPQOifJj7Xua9pG0s8jHVmKbw0_sJ_xrE5s6zF9Cz4aBmRmbSUXfEE7Smkgtair6h6vhjUAoui7ksOxGkrrsITEJ0uBoMjJ1xK2QzBbOW1t-E2AlKAJSCJQSKVchHv7w9oLpwn6iJXuIXsgq/s1600/91604.png" group-title="🔹Documentaries", Digi Life
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://dokagents.site/live/digilife/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kgw4kx2d/logo-big.png" group-title="🔹Documentaries",Earth Touch TV
 https://autentic-adventure-earth-1-gb.lg.wurl.tv/playlist.m3u8
@@ -2626,17 +2640,37 @@ http://stream.mcquack.net/416/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglAAEvbiNPHCdWbFQWteJx42nTCckMSVT6AtLUsjEaaMKZzM-HXSYIquZ3PXbWmLHPKsHhhaZDg5ITxemwO9YbUSC-a_8S-yZw012P3YK33B-EZ5tDMYCauokIPXTiBFb31E5G3Wo14vBeA1phTcuOaGZuke5hiBemJpjkilEBtMAS9pIlPFxnSlh3djfa/s1600/74231.png" group-title="🔹Sports",Go3 Sport 2
 http://eb4b8dcf.kablakaka.ru/iptv/8KSD5KFDXA6H88/18012/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",Digi Sport 1
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/digisport1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://dokagents.site/live/digisport1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",Digi Sport 2
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/digisport2/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://dokagents.site/live/digisport2/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",Digi Sport 3
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/digisport3/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://dokagents.site/live/digisport3/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",Digi Sport 4
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/digisport4/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMsm9DVDwfR1KPKuPdX9C3-QgfTgYXsHEkCpOO-NskqbXGzwpnQ0YixHbJ8dk8H5-CswQlZNG67mIfdNuOcufrZ9gmi2RLtm8QaQq8g0R7PQsr_BQqXKVfGOpNfNNLqVdZ9tt4f-ergvJkPUMNNoru28nDc0cYLIuQjQ8pBvDjEKdXBjO0jL0njHXcpwJU/s1600/91624.png" group-title="🔹Sports",
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://dokagents.site/live/digisport4/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XJB6zQKf/sport-plus.png" group-title="🔹Sports",Sport +
 #EXTVLCOPT:http-referrer=https://beetv.kz/
@@ -3384,9 +3418,13 @@ https://d1d726ny1vain2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTVLCOPT:http-referrer=https://dens.tv/
 https://op-flashcon-digdayahd-1.dens.tv/h/h18/index.m3u8?app_type=web&userid=lite&chname=My_Cinema_Europe_HD
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw4MMwRm4qfF8SNy3ccmbqLcsZmUlVmKBf5ar6pnONx6VU6C-bLO6vvI35tvNORdyq09PeYEhqkMger0Ic2PoN-9Zb8Z8TdjateSvZAXs-In4pS1GexHnqKUcEWe6WLELWWCFhULtoi9A7fuv0JxrhItocQk1LSN4YBWfWpmGCN5MwBPRNUz2EwYKrydPL/s1600/91610.png" group-title="🔹Movies",Film Mania
-#EXTVLCOPT:http-referrer=https://dens.tv/
-https://sporio.tv/api/proxy?url=https://dokagents.site/live/filmmania/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw4MMwRm4qfF8SNy3ccmbqLcsZmUlVmKBf5ar6pnONx6VU6C-bLO6vvI35tvNORdyq09PeYEhqkMger0Ic2PoN-9Zb8Z8TdjateSvZAXs-In4pS1GexHnqKUcEWe6WLELWWCFhULtoi9A7fuv0JxrhItocQk1LSN4YBWfWpmGCN5MwBPRNUz2EwYKrydPL/s1600/91610.png" group-title="🔹Movies", Film Mania
+#EXTVLCOPT:http-referrer=https://tvron.me/
+#EXTVLCOPT:http-origin=https://tvron.me
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvron.me/|referrer=https://tvron.me/|Origin=https://tvron.me|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://dokagents.site/live/filmmania/mono.m3u8
 
 #EXTINF:-1 tvg-id="ionplus.us" tvg-logo="https://i.postimg.cc/prNFcBVq/Ion-Plus-2024-svg.png" group-title="🔹Movies", ION Plus
 https://9c428b4b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX0lvblBsdXNfSExT/playlist.m3u8?ads.wurl_channel=1037
