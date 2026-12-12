@@ -3965,10 +3965,12 @@ https://tvizle.tr/api/yayin?c=hi-yah
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.71 Safari/537.36
 https://zharlzzz.short.gy/Mclassic
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtYIGgk-ml-sGjbNG13bUi02YAoc8iz4mVE8qqLsu3i9aV2OZYXk3mlBXnwfsCJbovztUX-IS4MC4qkEvWxUHOxdRB4kkyB_W0xIVngNatS2untVnG1e20_svELAmjadBRypVuv_rEJTRlunaShQYRfqCfueg-TzbTPVzk67zy9BzH0I-krnhE6Nrvl8T4/s1600/91501.png" group-title="🔹Music",4Ace Classic Hits
-#EXTVLCOPT:http-origin=https://www.4ace.tv/
-#EXTVLCOPT:http-referrer=https://www.4ace.tv/watch/4acetv-classic-hits
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtYIGgk-ml-sGjbNG13bUi02YAoc8iz4mVE8qqLsu3i9aV2OZYXk3mlBXnwfsCJbovztUX-IS4MC4qkEvWxUHOxdRB4kkyB_W0xIVngNatS2untVnG1e20_svELAmjadBRypVuv_rEJTRlunaShQYRfqCfueg-TzbTPVzk67zy9BzH0I-krnhE6Nrvl8T4/s1600/91501.png" group-title="🔹Music", 4Ace Classic Hits
+#EXTVLCOPT:http-referrer=https://www.4ace.tv/
+#EXTVLCOPT:http-origin=https://www.4ace.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.4ace.tv/|referrer=https://www.4ace.tv/|Origin=https://www.4ace.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://www.4ace.tv/","referrer":"https://www.4ace.tv/","Origin":"https://www.4ace.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/JCK572F1W9G64M5LPR44/hls3/now,-1m/m.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMgxz21alSUIrHVhsEOjezLHc6t4ivZzco_WbInEX5_BGDHlxLzYeITRhf-yTaQ-_dqDmaHfnw9dF1ya950n9wqbPV6uDXeEchXCAOEJlYmPAJe6bdBDGc3FLjEilpRchJ6l3-2p4IQ7vDj7kgIRfr440Sw4zg0Zo38SZLlMiSS36RN2JrK-HOCkPMHysz/s1600/91562.png" group-title="🔹Music",Life TV
