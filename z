@@ -2851,6 +2851,9 @@ https://atlantida1.aquax001.shop/tivisp/usergendl3f9xgfm1s.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=tyc-sports
 
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjziZ9llCd6zQAJCmHF_ZS6oMqMVuXfuCXVvG3YWO_HUBw8WxREH-HlSsmeJtEj2f9Vkd-lmJYdZbi7xvTkVffy3VyRzJWzW4pV7JAHJNTgn1PPpPG7mlf_i1dfvRdhvZ-gyEukUNVL3Ty1JamWeo8JoE9Hw2B7V9pRotJpzIScWWOCCW1bDk16s8cIp66u/s1600/91814.png" group-title="🔹Sports",T Sports 7
+https://sporio.tv/api/proxy?url=https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFZ_3oVeC-Yc5GvWkJGE-f9xlLIgwXtTvdrKe87nUnYx8CpSz22gdbNg5ugYOjLAVOaSKqi025w2pSe4AMrdxxgqw8gaAN33UwWP477X70Ij6oDBN5Span65CirNzTPjniSR251esjtNywpcTK9lBVWBQyP17MSthbh8iaJa5peOzTD9D-TF9e7FILMO2D/s1600/91223.png" group-title="🔹Sports",MUTV
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
