@@ -2395,7 +2395,7 @@ https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTHTTP:{"Referer":"https://tvivu.com/","referrer":"https://tvivu.com/","Origin":"https://tvivu.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://srv3.pxfy.dev/?u=4XJpAKrCpqtFIOM5tKqWqQwv6as0tO3u9Lifu-gcGjDH4Ym0iF6QyDurvnBulXlGM9gaTwa08y_1L56d_eI&exp=1796478251&sig=d39cccecba820ca8ca79c8897fad7a696555431833c9d6039dcf256e119fd705
 
-#EXTINF:-1 tvg-id="KOZOOM.TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWztSCU567MRhNbFuSgHXJkugu9VrkieXoVarBggZfChMdJkMDoaKkRZMKzCNuSVnaAYu0D0dyl2TzLy31KgmqaI3AnjzgIrtEpIadkSak3lVRMPCkbOl01GtErpPgbXLcmcuKv5GBsX8XGcSJ5vRmyiLzTx13NjR5cumYAjETxZi1uQhdgoC2BV059Fw3/s207/80845.png" group-title="🔹Sports",Kozoom TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWztSCU567MRhNbFuSgHXJkugu9VrkieXoVarBggZfChMdJkMDoaKkRZMKzCNuSVnaAYu0D0dyl2TzLy31KgmqaI3AnjzgIrtEpIadkSak3lVRMPCkbOl01GtErpPgbXLcmcuKv5GBsX8XGcSJ5vRmyiLzTx13NjR5cumYAjETxZi1uQhdgoC2BV059Fw3/s207/80845.png" group-title="🔹Sports",Kozoom TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
@@ -2408,6 +2408,9 @@ https://streams2.sofast.tv/ptnr-yupptv/title-KOZOOM-ENG_yupptv/v1/master/611d79b
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvivu.com/|referrer=https://tvivu.com/|Origin=https://tvivu.com|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 #EXTHTTP:{"Referer":"https://tvivu.com/","referrer":"https://tvivu.com/","Origin":"https://tvivu.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://srv1.pxfy.dev/?u=E3snZzC8EZS2coHHZPBXsIgmRCbBydbUENJgWHDgZ_Vlc0QXEX8NX0JyTHS7U4-qy_2aQztPea-z8l8nvdAz8Y9ITeVz7JKmAFJyRKwFQyMb6LGyPpin&exp=1796469889&sig=400ef77fa578c5360c4772b5db3eb9ad45faf40a0898f5e4c323c529d2b27381
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDo0_0W41Bhcs6BiCI_ZaDjT_t4bKzQZycfI3jnyY9VE095jsl4XtQwuF6CsHvoyQ26vKDqEivCFLjahKhUYqFOidpTGXfUbBY66nlHUldfUbkXFVXZwfjUdwiKeYOXeRHtYU_hvBN0sgIHrNuFlrooDdl0OGzaMjhAlgYYWqBDttn6giengqYodfGuXCi/s1600/91841.png"" group-title="🔹Sports",Bike Channel
+https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 
 #EXTINF:-1 tvg-id="eec9d131b4095083a23c485d804c8b2d" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0nYwgYsFVyItdmS5WUIdNRjY_xhxgLH5j17LvRqTC7ndL0pgw8QqvdZ5KhMSddiair_izORaHktd5nTny7wJ5NSiQ7RnnEGSnFrvOu8KTHgGWibswXcwTLqHCKJ7w6VieesD137CnKITPV9_JWRWo-mgGMj_1PFawkNp6n_-W18PRN-N52TBIPaBe6Lva/s1600/91197.png" tvg-chno="612" group-title="🔹Sports",American Ninja Warrior
 https://jmp2.uk/rok-eec9d131b4095083a23c485d804c8b2d.m3u8
