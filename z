@@ -2412,6 +2412,11 @@ https://streams2.sofast.tv/ptnr-yupptv/title-KOZOOM-ENG_yupptv/v1/master/611d79b
 #EXTHTTP:{"Referer":"https://tvivu.com/","referrer":"https://tvivu.com/","Origin":"https://tvivu.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://srv1.pxfy.dev/?u=E3snZzC8EZS2coHHZPBXsIgmRCbBydbUENJgWHDgZ_Vlc0QXEX8NX0JyTHS7U4-qy_2aQztPea-z8l8nvdAz8Y9ITeVz7JKmAFJyRKwFQyMb6LGyPpin&exp=1796469889&sig=400ef77fa578c5360c4772b5db3eb9ad45faf40a0898f5e4c323c529d2b27381
 
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj76bZUyEuIKbfR4pNSzVKQyOxZte5CSUDla5uq0K3KA3KXoI4EoPKqIfz13lvnHEmKoDmJhpQsv1BT89MMW5dgkLaF4a-5NyU5pVBsLSuF-SQ00b1KEvWfaSriY5gpaIUlSOHvqcI4ZXL3WLmIHDjAUPttk3fzT1WQd86wSZN4xgpvY1Uha3fRhN6kfWAg/s1600/81315.png" group-title="🔹Sports",Realitatea Sportiva
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+https://tvizle.tr/api/yayin?c=realitatea-sportiva
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDo0_0W41Bhcs6BiCI_ZaDjT_t4bKzQZycfI3jnyY9VE095jsl4XtQwuF6CsHvoyQ26vKDqEivCFLjahKhUYqFOidpTGXfUbBY66nlHUldfUbkXFVXZwfjUdwiKeYOXeRHtYU_hvBN0sgIHrNuFlrooDdl0OGzaMjhAlgYYWqBDttn6giengqYodfGuXCi/s1600/91841.png"" group-title="🔹Sports",Bike Channel
 https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 
@@ -2447,11 +2452,6 @@ https://tvizle.tr/api/yayin?c=htv-sports
 
 #EXTINF:-1 tvg-id="" group-title="🔹Sports" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzspwvPZAIESYj_pr8xVOTdYYa7TJnvGQJzQ1ML-84a4gTkKyfcVGfX5KVMbEIE9zr0d-P0uVQ6EtR14GUNAJ5AglITmN2Ar8cKsrjCIZSNsftE4Prh_iWc3qI-sU4SG0qmdZpJojCdi25kH2aJ2j6qxv8dNA4LKOYbm9cHYufoQ_jGr7EZwP6qA82FUIy/s554/81365.png",1TV Sports
 https://tv.cdn.xsg.ge/gpb-2tv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj76bZUyEuIKbfR4pNSzVKQyOxZte5CSUDla5uq0K3KA3KXoI4EoPKqIfz13lvnHEmKoDmJhpQsv1BT89MMW5dgkLaF4a-5NyU5pVBsLSuF-SQ00b1KEvWfaSriY5gpaIUlSOHvqcI4ZXL3WLmIHDjAUPttk3fzT1WQd86wSZN4xgpvY1Uha3fRhN6kfWAg/s1600/81315.png" group-title="🔹Sports",Realitatea Sportiva
-#EXTVLCOPT:http-referrer=https://tvizle.tr/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://tvizle.tr/api/yayin?c=realitatea-sportiva
 
 #EXTINF:-1 tvg-id="" group-title="🔹Sports" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBMXL0CnQFXwSeBR_3zir-tNLcXq-zzBK54JMSLKvH5QFoT0SuqQ4j9QQBRm1UtQFuaqpGe_Y6I_AW7tJbGsOmMqMbGngfPMGeOSRC8pLVU4O4yLpEOxPfLo_b4dSTetxDhgwmeJLnkQvC7m3cUjchKbfTkOWznb7_LjQFnyg6h0tjot0hSJdKApZWfxbf/s1600/81319.png",TLT Sports
 https://tltsports.rst.ae/index.m3u8
@@ -2622,7 +2622,7 @@ https://otte.live.fly.ww.aiv-cdn.net/nrt-nitro/live/clients/dash/enc/jqgipka8z9/
 #EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://tvizle.tr/api/yayin?c=nbc-sports-now
 
-#EXTINF:-1 tvg-id=""  tvg-logo="https://i.postimg.cc/g0n9qWws/Fubo-Sports-Net.png" group-title="🔹Sports",Fubo Sports Network
+#EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsUZrN459A73DwuNLtYlUDZFttg6wZ5vs2PD-Fb-FoVK0S2CvyanzLqLT3M7t4uGYwNjmMES3QGHKAd-xwIknppkigsSRJcWahp5JhB-itDYP3_z-DM75oJleZc3NERWKFTaaKt4H6WDC1FbggeWwifiHekax0HIJXfn7PA2s-aUWRgIvGJuWqT-MTwT37/s1600/91980.png" group-title="🔹Sports",Fubo Sports Network
 https://sporio.tv/api/proxy?url=https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-my80mdopn16vn.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=USAJ2200023Z0
 
 #EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfrsfHxnIpTIhHLhLDHF5K9KCmSien4AM5GlOtReqxwXz8lBcx8cTzvnLAgNAyuG-nppMKTTpfHCwvxMgbJItN4ZzB2V0BBdedkm1H9q9FMcJaO4tm3kxvzDUFIJ-uxlyIFTEyrdQQOzk0HyoE_URV38uM8McQw3_mIj-hmdTJKzlBomWix3TtjkEH27lD/s1600/91969.png" group-title="🔹Sports",RyZ Sports Network
