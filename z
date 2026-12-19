@@ -1967,7 +1967,7 @@ https://tvizle.tr/api/yayin?c=love-the-planet
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SxfCQxVG/Animal-Planet.png" group-title="🔹Documentaries",Animal Planet HD
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://tvizle.tr/api/yayin?c=animal-planet-in
+https://tvizle.tr/api/yayin?c=animal-planet-us
 
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-logo="https://i.postimg.cc/FKjsnbjf/AP.png" group-title="🔹Documentaries",Animal Planet HD 2
 #KODIPROP:inputstream.adaptive.manifest_type=dash
