@@ -2128,8 +2128,13 @@ https://aka-live1050.delivery.roku.com/db18e9b0-cdf6-426a-b032-a04af36b5d8e/t2-o
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/bvznny2W/RTDoc.png" group-title="🔹Documentaries",RT Documentary
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/yYvxdX8C/CGTN-Discovering-China.png" group-title="🔹Documentaries",CGTN Discovering China
-https://ml-pull-hwc.myco.io/CGTN/hls/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/yYvxdX8C/CGTN-Discovering-China.png" group-title="🔹Documentaries",Discovering China
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-origin=https://tvizle.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvizle.tr/|referrer=https://tvizle.tr/|Origin=https://tvizle.tr|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvizle.tr/api/yayin?c=discovering-china
 
 #EXTINF:-1 tvg-id="AutenticHistory" tvg-logo="https://i.postimg.cc/nVk2KJVR/markup-62223.png" group-title="🔹Documentaries",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
@@ -3422,9 +3427,12 @@ https://stream8.cinerama.uz/1004/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L5CNd0mh/Africa-24-Sport.png" group-title="🔹Sports",Africa 24 Sport
 https://tvizle.tr/api/yayin?c=africa-24-sport&u=https%3A%2F%2Fedge14.vedge.infomaniak.com%2Flivecast%2Fik%3Aafrica24sport%2Fchunklist_w1439384517.m3u8&s=M3OENLhMsCM9flQ4CJn844nu
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0LyMR3G/BMSport.png" group-title="🔹Sports",BM Sport
-#EXTVLCOPT:http-referrer=https://limex.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/d0LyMR3G/BMSport.png" group-title="🔹Sports",BM Sport
+#EXTVLCOPT:http-referrer=https://limex. tv/
+#EXTVLCOPT:http-origin=https://limex. tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://limex. tv/|referrer=https://limex. tv/|Origin=https://limex. tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://limex. tv/","referrer":"https://limex. tv/","Origin":"https://limex. tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://uae.iptv2022.com/B_sport/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Zn1NjW4W/All-S.png" group-title="🔹Sports",AllSports
