@@ -2614,6 +2614,14 @@ https://p5.streamhostingcdn.top/stream/19/index.m3u8?token=&exp=0
 #KODIPROP:inputstream.adaptive.license_key=f8cb24b4af1e7a264c45d56a0e81dbbc:9eedd222f21558d337a16bae3386eedd
 https://otte.live.fly.ww.aiv-cdn.net/nrt-nitro/live/clients/dash/enc/jqgipka8z9/out/v1/4f353d665b344446894f2da1a028fa62/cenc.mpd
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqTejPc7qqoZEtxfYyaIk7l6veowjcB_VvUEG_7bViYaLP2AwsuK0e3TqIobZcesvNCnJ-hAqyg7E5QaR0nzlV7hsAfVVPh20z9ppsW3A8FunSzfakMlKRMobOHfNsg8C7S8mQjB-rVjE35lWvS9Lx76yFxgIj_0gbP4w5hLKs6twvnpJqH7MZipN0ai5T/s1600/91975.png" group-title="🔹Sports", NBC Sports Now
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-origin=https://tvizle.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvizle.tr/|referrer=https://tvizle.tr/|Origin=https://tvizle.tr|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvizle.tr/api/yayin?c=nbc-sports-now
+
 #EXTINF:-1 tvg-id=""  tvg-logo="https://i.postimg.cc/g0n9qWws/Fubo-Sports-Net.png" group-title="🔹Sports",Fubo Sports Network
 https://sporio.tv/api/proxy?url=https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-my80mdopn16vn.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=USAJ2200023Z0
 
