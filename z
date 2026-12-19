@@ -5200,7 +5200,7 @@ https://ifood-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="Cocina"  tvg-logo="https://i.postimg.cc/wMcQqx9t/Cocina.png" group-title="🔹Kitchen Show",Cocina
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f1acdaa8ba90f0007d5e760/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&is_lat=1&platform=web&rdid=channel&tags=ROKU_CONTENT_TAGS
 
-#EXTINF:-1 tvg-id="DoraTV.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfX8_D0JAidc22Yu3awTQ6RR3s8Y8RjRFKYopVFGpzlR4BlgGL93hrGzOrcmvlPNzhTwsTuHBGxW7GISpKYSIZQ9yYgysYCmZYgo-d3vzzsNFu-spJbhVBTkOjjI22GvG6vEYAZLOC-X9bQWcRuBjKwB1Ug0Hi8Zh5NBcH5PvGZosNcrjZJAQprxmAGXWi/s1415/87452.png" group-title="🔹Kids",Dora The Explorer
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfX8_D0JAidc22Yu3awTQ6RR3s8Y8RjRFKYopVFGpzlR4BlgGL93hrGzOrcmvlPNzhTwsTuHBGxW7GISpKYSIZQ9yYgysYCmZYgo-d3vzzsNFu-spJbhVBTkOjjI22GvG6vEYAZLOC-X9bQWcRuBjKwB1Ug0Hi8Zh5NBcH5PvGZosNcrjZJAQprxmAGXWi/s1415/87452.png" group-title="🔹Kids",Dora The Explorer
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=dora-tv
@@ -5209,6 +5209,9 @@ https://tvizle.tr/api/yayin?c=dora-tv
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=south-park
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglLMBCEf7ZcjTUcwGSqQFNQQWzeYPsTNev37vH4Ihr3r4KMVybm_YR-PI9vSIicw-scVbTzQG3oN5hoW4nZW1HzS930UHRSyKqk2onebpyQwIa_g6CvF9Q3SFDg-85w4cuWp8c_mUaQjN-kWbO2Ej_dZmq0ItMjXYN9Tl6Yjfdl5vbYWjwRl66KQ8a3SJK/s1600/91987.png" group-title="🔹Kids",Babies Channel
+https://d390zi2w1jc4t4.cloudfront.net/master.m3u8
 
 #EXTINF:-1 tvg-id="BabySharkTV.us@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge-waFG-srs7sycJYfmnEbXTfXPLOYEhlwMDtkAvWzFzLC-7R0yJ26ils0U3IxTp29Ro9B57JIrEKSQ81dxQDbOF1DqLAWdzok2molixx3tER4pa1l5r1N4UC5b69JbgDLxXfMrA1TQ4-Wltgb5XJmLDT9njidYfbNB7YZLh2BG86RxrfW4EJcMvpOg9_N/s508/87448.png" group-title="🔹Kids",Baby Shark TV
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
