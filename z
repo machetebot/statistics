@@ -2366,10 +2366,13 @@ https://zharlzzz.short.gy/4RP2yE
 #EXTINF:-1 tvg-id="" group-title="🔹Sports" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/6/64/Caz%C3%A9TV_logo.svg/1920px-Caz%C3%A9TV_logo.svg.png",CazeTV
 https://cdn-sp2.satlabscloud.com.br/CAZE_TV/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7 
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGhKEXwCaLBkiV9zfb1XdQayL2nfjeDuRwv-RQ7CVPoLysuEZ3SecUoPSBxXbk3t23CsKNNfI6zjavZBjbBNJ1SXiT-ryut_sK-H4bQB2uCYuuHYubiReFzzyca7uqT_iPHOQtN6xZw1_FDY7oy1VFqnKtfWutrN8Pm1Rb6SbNBlJGoN068a4qafBKTWVm/s1600/81313.png" group-title="🔹Sports",Claro Sports
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGhKEXwCaLBkiV9zfb1XdQayL2nfjeDuRwv-RQ7CVPoLysuEZ3SecUoPSBxXbk3t23CsKNNfI6zjavZBjbBNJ1SXiT-ryut_sK-H4bQB2uCYuuHYubiReFzzyca7uqT_iPHOQtN6xZw1_FDY7oy1VFqnKtfWutrN8Pm1Rb6SbNBlJGoN068a4qafBKTWVm/s1600/81313.png" group-title="🔹Sports",Claro Sports
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://tvizle.tr/api/yayin?c=claro-sports
+#EXTVLCOPT:http-origin=https://tvizle.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvizle.tr/|referrer=https://tvizle.tr/|Origin=https://tvizle.tr|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvizle.tr/api/yayin?c=claro-sports&i=1
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFyuOn7qbBkckJy1uQrO5fdS7w8OG3BmDi1EDMd79IOvfI1ym2N1mpZ8Yw6diZ5_u9kQDJGHEoW0NFTst0Y1BrDW0h12YYhGrhbG5kh_RhDRDJgavquh6z5o-V2HPp_QnTgcEH05GGfekaH5ghyphenhyphen6oAR8aFQQgHvf8gkaoxyl8wlUvP7b40sd-UOyduDkTP/s1600/91603.png" group-title="🔹Sports",5Sport 4K
 #EXTVLCOPT:http-referrer=https://freetv.studio/channel/5Sport4K.il
@@ -2445,7 +2448,7 @@ https://tvizle.tr/api/yayin?c=htv-sports
 #EXTINF:-1 tvg-id="" group-title="🔹Sports" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzspwvPZAIESYj_pr8xVOTdYYa7TJnvGQJzQ1ML-84a4gTkKyfcVGfX5KVMbEIE9zr0d-P0uVQ6EtR14GUNAJ5AglITmN2Ar8cKsrjCIZSNsftE4Prh_iWc3qI-sU4SG0qmdZpJojCdi25kH2aJ2j6qxv8dNA4LKOYbm9cHYufoQ_jGr7EZwP6qA82FUIy/s554/81365.png",1TV Sports
 https://tv.cdn.xsg.ge/gpb-2tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj76bZUyEuIKbfR4pNSzVKQyOxZte5CSUDla5uq0K3KA3KXoI4EoPKqIfz13lvnHEmKoDmJhpQsv1BT89MMW5dgkLaF4a-5NyU5pVBsLSuF-SQ00b1KEvWfaSriY5gpaIUlSOHvqcI4ZXL3WLmIHDjAUPttk3fzT1WQd86wSZN4xgpvY1Uha3fRhN6kfWAg/s1600/81315.png" group-title="🔹Sports",Claro Sports
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj76bZUyEuIKbfR4pNSzVKQyOxZte5CSUDla5uq0K3KA3KXoI4EoPKqIfz13lvnHEmKoDmJhpQsv1BT89MMW5dgkLaF4a-5NyU5pVBsLSuF-SQ00b1KEvWfaSriY5gpaIUlSOHvqcI4ZXL3WLmIHDjAUPttk3fzT1WQd86wSZN4xgpvY1Uha3fRhN6kfWAg/s1600/81315.png" group-title="🔹Sports",Realitatea Sportiva
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=realitatea-sportiva
