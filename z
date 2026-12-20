@@ -2128,7 +2128,7 @@ https://aka-live1050.delivery.roku.com/db18e9b0-cdf6-426a-b032-a04af36b5d8e/t2-o
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/bvznny2W/RTDoc.png" group-title="🔹Documentaries",RT Documentary
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/yYvxdX8C/CGTN-Discovering-China.png" group-title="🔹Documentaries",Discovering China
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/yYvxdX8C/CGTN-Discovering-China.png" group-title="🔹Documentaries",Discovering China
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-origin=https://tvizle.tr
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
