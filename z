@@ -1982,6 +1982,15 @@ https://tvcdn.tv.telia.lt/live/eds/Animal_Planet_HD_H/DASH_5_CPIX_NPVR/Animal_Pl
 #KODIPROP:inputstream.adaptive.license_key=436b69f987924fcbbc06d40a69c2799a:c63d5b0d7e52335b61aeba4f6537d54d
 https://qp-pldt-live-bpk-01-prod.akamaized.net/bpk-tv/cg_animal_planet_sd/default/index.mpd
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/7hrZTgZw/National-Geographic.png" group-title="🔹Documentaries",National Geographic
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-origin=https://tvizle.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvizle.tr/|referrer=https://tvizle.tr/|Origin=https://tvizle.tr|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvizle.tr/api/yayin?c=national-geographic-us
+
+
 #EXTINF:-1 tvg-id="NationalGeographic.us" group-title="🔹Documentaries" tvg-logo="https://i.postimg.cc/7hrZTgZw/National-Geographic.png",National Geographic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
@@ -1990,14 +1999,6 @@ https://qp-pldt-live-bpk-01-prod.akamaized.net/bpk-tv/cg_animal_planet_sd/defaul
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
 https://dash2.antik.sk/stream/hisi_ngc/playlist_cbcs.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/7hrZTgZw/National-Geographic.png" group-title="🔹Documentaries",National Geographic
-#EXTVLCOPT:http-referrer=https://tvizle.tr/
-#EXTVLCOPT:http-origin=https://tvizle.tr
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvizle.tr/|referrer=https://tvizle.tr/|Origin=https://tvizle.tr|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
-https://tvizle.tr/api/yayin?c=national-geographic-us
 
 #EXTINF:-1 tvg-id="National.Geographic.Wild.HD.us2" tvg-logo="https://i.postimg.cc/HL3xRJz4/Nat-Geo-Wild.png" group-title="🔹Documentaries",National Geographic Wild
 #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey #KODIPROP:inputstream.adaptive.license_key=76f4714902e048e481eb4224d1cf0e66:ea1d9b76cf4425d20513f8d660ee69e4 https://cache07.zapitv.com/live/eds_c2/nat_geo_wild_hd/dash_live_ez/nat_geo_wild_hd.mpd
@@ -2014,7 +2015,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/c9sshqw4lf/
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0Ny09KhH/Viasat-History.png" group-title="🔹Documentaries",Viasat History
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8
+https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0Ny09KhH/Viasat-History.png" group-title="🔹Documentaries",Viasat History 2
@@ -2249,10 +2250,10 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2351
 #EXTINF:-1 tvg-id="BKFC.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnRDk4R4ajIoJ7Eze0xbs89GuKJ-UoimjchC_VVTmF83fNpfwVdM_o3k2xBmpjL14y2k0tuPnvLEfJv-LZmABGDTFczHyM7kONtFSc1yJBx0-L4yLI5tT36qw9zZLbPMah8JzPdTUKXWBUsMYADTPjeZzzAxwkqPxDnPMmuxTrAVNhRVT6or2ATwe-p0c9/s1024/80737.png" group-title="🔹Sports",Bare Knuckle Fighting Championship
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/486.m3u8
 
-#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii98u-qhbYt94FX4KSGhOj5QN_6cFH1fUnDoO1feSlwPkTZ8qEtF5jGHvr1IWmrMxtGZFiRVAz7fWYteevDr9UyVrhCMpN1SV3qe56M_NH29rt9lQm28HhxtA-KaC9rnAgosRploIbsHP4tmVyH3YLi6Q1-em0jL3j0RwFVAKzYq1qIwQmXyyd63iRNvyR/s228/80738.png" group-title="🔹Sports",Bellator MMA
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii98u-qhbYt94FX4KSGhOj5QN_6cFH1fUnDoO1feSlwPkTZ8qEtF5jGHvr1IWmrMxtGZFiRVAz7fWYteevDr9UyVrhCMpN1SV3qe56M_NH29rt9lQm28HhxtA-KaC9rnAgosRploIbsHP4tmVyH3YLi6Q1-em0jL3j0RwFVAKzYq1qIwQmXyyd63iRNvyR/s228/80738.png" group-title="🔹Sports",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 
-#EXTINF:-1 tvg-id="HardKnocks" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVLDKm1sKZLWbM9d9QhjSL4gw__hYsI7mhoIvcfU2HcZCAbdQsfsBKzEeA01bs-z3b5wo1WvtB_1Lpx9i7WKz1mVK6OTf4ZQJ0itF1dL06P3wvoEy3ElDbPndK1IXx6XgfWyur7NJg2YBO_T4av1G5kbXflijBdc_OzQ6fhuhfA7eH2rQbpYcpFks8d_a-/s200/80747.png" group-title="🔹Sports",Hard Knocks
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVLDKm1sKZLWbM9d9QhjSL4gw__hYsI7mhoIvcfU2HcZCAbdQsfsBKzEeA01bs-z3b5wo1WvtB_1Lpx9i7WKz1mVK6OTf4ZQJ0itF1dL06P3wvoEy3ElDbPndK1IXx6XgfWyur7NJg2YBO_T4av1G5kbXflijBdc_OzQ6fhuhfA7eH2rQbpYcpFks8d_a-/s200/80747.png" group-title="🔹Sports",Hard Knocks
 https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
 
 #EXTINF:-1 tvg-id="wwe0100foxsportspremium" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJtza8J-2oy9X6oKR7zX3aDj-5Rgf6mk-vWEccnWKoRt5qOgQKs9p51lKHDbdRePOUQwMjVSayh1nU6spLe5ERzJDS26ispSEnDo7qV9E-IaA9D4CZCx97TNPfZcoNEUTscgYIlyNWzE_RGcUI9MjIUd8LyOfSGcpswk6GZdeyIzlBivqw7CfZeSYPluA8/s250/80741.png" group-title="🔹Sports",Budo Sento Championship
@@ -2260,13 +2261,13 @@ https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d2
 #KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 
-#EXTINF:-1 tvg-id="UFA" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikscGixCqxRIpjYwGGk-ussQ_aKb0PzfikjUg2IOT8B8mZ7fBXQtSu212i5de8hK8s52KK3nqzRh8JQT2zj_DSluHQ2E_N_Gat7y7nKDOLHAiMhb_zw2DIV5lWwx1KvANPT365HXrHg5DggV3vc0xmU3SHAdnItkGWYeZYJlEuNAitxOdPZGlI7DPhxFY0/s724/80744.png" group-title="🔹Sports",United Fight Alliance
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikscGixCqxRIpjYwGGk-ussQ_aKb0PzfikjUg2IOT8B8mZ7fBXQtSu212i5de8hK8s52KK3nqzRh8JQT2zj_DSluHQ2E_N_Gat7y7nKDOLHAiMhb_zw2DIV5lWwx1KvANPT365HXrHg5DggV3vc0xmU3SHAdnItkGWYeZYJlEuNAitxOdPZGlI7DPhxFY0/s724/80744.png" group-title="🔹Sports",United Fight Alliance
 https://9ab4bcc639c845d2b682105f4e9afbf8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/SportsTribal-eu_UnitedFightAlliance/playlist.m3u8?ads.wurl_channel=1569
 
 #EXTINF:-1 channel-id="685aa802fb6023de7cc56357" tvg-id="685aa802fb6023de7cc56357" tvg-chno="55" tvg-name="Dominance FC" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCldY58OlXvriZ6v7RKkZ-TUZ-ha_Tt3xXdw085ueDAbs0xCgLoirg-30_MBsmGoBSAbaI6X9zMc36lp7_Ew0OTrUgI4dtEHpIZZkN8Vl7_ATY3ZdgnaCg8sSqD3lGWbt7zCVLf1PmKPu301vmd0B76Reonztw0KEZ7xqbOT3xBflqeiUJR7bT_D8h8C1Z/s320/80746.png" group-title="🔹Sports",Dominance Fighting Championship
 https://jmp2.uk/plu-685aa802fb6023de7cc56357.m3u8
 
-#EXTINF:-1 tvg-id="PFL"  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixAUJ4Ju7P3sMo7hTcOFIJX_0hfOnR1GMPGKTPql88KMk5AyxDeYviZZXoIK0pRWQerWG7OfZTFNSZh2nOv0DU5kT7p7vnA6aT1QTY4rPQ01_SfoIkCZaX34JYQlx0x7UgOCvUNN81-kt18tpw9x9JIsAHTX_rSqXQw-4HMuJF45ECrXBWjfhjZZ-0xm2k/s250/80748.png" group-title="🔹Sports",Professional Fighters League
+#EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKq8lSypxH_OFpctH30bZQF8GKd_c-g5yEeqamXEYDGYBkrttftGzV8CZm15YENmzZLYA2JIix3wKClSyGVU6H7WUCmiUwKiVUgLXAM-29lZRpIZj9tS9gNb0SZ5tR0U72qaCS3XEA_WskErxXvXKCkZdGjQd3NcVGs4XYhbK9so_ZDnvS0-hX7nxzZbXX/s1600/92015.png" group-title="🔹Sports",Professional Fighters League
 https://d856dff4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U3BvcnRzVHJpYmFsLWdiX1BGTE1NQV9ITFM/playlist.m3u8?ads.wurl_channel=1309
 
 #EXTINF:-1 tvg-id="FTF.us"  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj34f9K_go8oFi8PP8UyBFUk-lenVGr7JTZn9L_xI4j6yyAXoVwKVe9psOzK_x8cGFo0XOwKg67LssuIVqse1GfjebffeCYsTF-QCxB7Pz0NvddYDAqew2_iYJfK7cCOr3IzKn2ZGVPzoqiIdbsptzaAVIPsaO2cExE6dYMTNHIds8YXiszvcEe8QfdBu78/s780/81358.png" group-title="🔹Sports",FTF Sports
@@ -2828,29 +2829,45 @@ https://cronos.mangora1.cfd/puki2/usergendxpk2s6utg0l.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://cronos.mangora1.cfd/puki3/usergendxp3sj2utk9g.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/9Mm1fJ8Q/Super-Sport1.png" group-title="🔹Sports",Super Sport 1
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio0T0CWq954sEhbAQv_wQWwLasNRwCSIhryz-einOQ-Jnu5roQjuMRshmbO5_YTdWDwtvCN2qrBgGFORrmf41k355See_ku05Wm-HzM6Qyfv7vot9LdnFChqIPXMLVKHObkBSFBABMaejR9EGU3PRyGk1AQy5BeMD66fgeIrGFebwokTOTFKrS5knI6D7c/s1600/92014.png" group-title="🔹Sports",Super Sports 1
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://kudos111.terranovax1.cfd/kuk1/usergendx472snx93kdgwqrnd.m3u8
+#EXTVLCOPT:http-origin=https://canale-tv.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://canale-tv.net/|referrer=https://canale-tv.net/|Origin=https://canale-tv.net|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://canale-tv.net/","referrer":"https://canale-tv.net/","Origin":"https://canale-tv.net","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://cdn.akamaisla.shop/duku1/lx0uh1kwo49t74sjf.asp
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kX6sDVcG/Super-Sport2.png" group-title="🔹Sports",Super Sport 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio0T0CWq954sEhbAQv_wQWwLasNRwCSIhryz-einOQ-Jnu5roQjuMRshmbO5_YTdWDwtvCN2qrBgGFORrmf41k355See_ku05Wm-HzM6Qyfv7vot9LdnFChqIPXMLVKHObkBSFBABMaejR9EGU3PRyGk1AQy5BeMD66fgeIrGFebwokTOTFKrS5knI6D7c/s1600/92014.png" group-title="🔹Sports",Super Sports 2
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://kudos111.terranovax1.cfd/kuk2/usergendx0ul2J8tsDx9lgcddwqrnd.m3u8
+#EXTVLCOPT:http-origin=https://canale-tv.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://canale-tv.net/|referrer=https://canale-tv.net/|Origin=https://canale-tv.net|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://canale-tv.net/","referrer":"https://canale-tv.net/","Origin":"https://canale-tv.net","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://cdn.akamaisla.shop/duku1/lx0uh1kwo49t74sjf.asp
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLn7DrbZ/Super-Sport3.png" group-title="🔹Sports",Super Sport 3
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio0T0CWq954sEhbAQv_wQWwLasNRwCSIhryz-einOQ-Jnu5roQjuMRshmbO5_YTdWDwtvCN2qrBgGFORrmf41k355See_ku05Wm-HzM6Qyfv7vot9LdnFChqIPXMLVKHObkBSFBABMaejR9EGU3PRyGk1AQy5BeMD66fgeIrGFebwokTOTFKrS5knI6D7c/s1600/92014.png" group-title="🔹Sports",Super Sports 3
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://pulse1.zalmora1.cfd/kuk3/usergendxt1v8klq6rnd.m3u8
+#EXTVLCOPT:http-origin=https://canale-tv.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://canale-tv.net/|referrer=https://canale-tv.net/|Origin=https://canale-tv.net|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://canale-tv.net/","referrer":"https://canale-tv.net/","Origin":"https://canale-tv.net","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://cdn.akamaisla.shop/duku1/lx0uh1kwo49t74sjf.asp
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/K8tdkpN1/Super-Sport4.png" group-title="🔹Sports",Super Sport 4
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio0T0CWq954sEhbAQv_wQWwLasNRwCSIhryz-einOQ-Jnu5roQjuMRshmbO5_YTdWDwtvCN2qrBgGFORrmf41k355See_ku05Wm-HzM6Qyfv7vot9LdnFChqIPXMLVKHObkBSFBABMaejR9EGU3PRyGk1AQy5BeMD66fgeIrGFebwokTOTFKrS5knI6D7c/s1600/92014.png" group-title="🔹Sports",Super Sports 4
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://pulse1.zalmora1.cfd/kuk4/usergendlg1ks0t2n.m3u8
+#EXTVLCOPT:http-origin=https://canale-tv.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://canale-tv.net/|referrer=https://canale-tv.net/|Origin=https://canale-tv.net|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://canale-tv.net/","referrer":"https://canale-tv.net/","Origin":"https://canale-tv.net","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://cdn.akamaisla.shop/duku1/lx0uh1kwo49t74sjf.asp
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/NMCVq3g3/Super-Sport5.png" group-title="🔹Sports",Super Sport 5
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio0T0CWq954sEhbAQv_wQWwLasNRwCSIhryz-einOQ-Jnu5roQjuMRshmbO5_YTdWDwtvCN2qrBgGFORrmf41k355See_ku05Wm-HzM6Qyfv7vot9LdnFChqIPXMLVKHObkBSFBABMaejR9EGU3PRyGk1AQy5BeMD66fgeIrGFebwokTOTFKrS5knI6D7c/s1600/92014.png" group-title="🔹Sports",Super Sports 5
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
+#EXTVLCOPT:http-origin=https://canale-tv.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://canale-tv.net/|referrer=https://canale-tv.net/|Origin=https://canale-tv.net|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://canale-tv.net/","referrer":"https://canale-tv.net/","Origin":"https://canale-tv.net","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://cdn.akamaisla.shop/duku1/lx0uh1kwo49t74sjf.asp
 
 #EXTINF:-1 tvg-id="" group-title="🔹Sports" tvg-logo="https://i.postimg.cc/FHYTnJCw/Sukan.png",Sukan+
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
