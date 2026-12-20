@@ -2136,6 +2136,14 @@ https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 #EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://tvizle.tr/api/yayin?c=discovering-china
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhfy7dmda_smAhudrtbHQGbjQpPZLabCjbEVsLVPWN82lzY0Xbg3uvBa-WLKHr5snGkQzgDbIVid5_tmSWgT7WvhBYA7hkpUJeqxmeKBAOeMhjCbJ4xJqSeuYPnFSuZR6yrIpr_Lm4q2oCLbe42u5gLB3HzBh0m_aKnbNCSBORofoxrii872YGQHyURoLA/s1600/91992.png" group-title="🔹Documentaries",China Travel
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-origin=https://tvizle.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvizle.tr/|referrer=https://tvizle.tr/|Origin=https://tvizle.tr|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvizle.tr/api/yayin?c=china-travel
+
 #EXTINF:-1 tvg-id="AutenticHistory" tvg-logo="https://i.postimg.cc/nVk2KJVR/markup-62223.png" group-title="🔹Documentaries",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
 
