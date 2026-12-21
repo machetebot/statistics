@@ -4485,7 +4485,7 @@ https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-s
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/y6bDGVX4/TVRock.jpg" group-title="🔹Music",TV Rock Live
 https://video03.logicahost.com.br/tvrockhd/tvrockhd/playlist.m3u8
 
-#EXTINF:-1 tvg-id="XiteRock"  tvg-logo="https://i.postimg.cc/qvktGWFx/XITE-Rock-x-Metal.png" group-title="🔹Music",Xite Rock
+#EXTINF:-1 tvg-id=""  tvg-logo="https://i.postimg.cc/qvktGWFx/XITE-Rock-x-Metal.png" group-title="🔹Music",Xite Rock
 https://d1km5mimggxbs8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1wx09ca45r6yu/XITE_Rock_On.m3u8
 #https://d198ro05q94rc4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c5xdq9qwilrd2/XITE_Rock_On.m3u8
 
@@ -4493,6 +4493,9 @@ https://d1km5mimggxbs8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=vantage-rock
+
+#EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih-dx8Z5hUaYdnLSR1vJKPA0D1rycY-zx2Ypd7s_G7uGPrcPBH71M7L_awoRF8KxbLt4ICZOTkiKDUM_te_O3Kqz_YB7LpBSzo9eQcdGpg2soBGc024v68NdEePw7S69R5LHqvKpuFo0H9y4daYRn2ALOoWuy1J1595FNU-Bxl7H171fcHs-LCOh7ClPsz/s1600/92018.png" group-title="🔹Music",Deluxe Rock
+https://video03.logicahost.com.br/tvrockhd/tvrockhd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PulseRockTV" tvg-logo="https://i.postimg.cc/yNPbrxMq/PRTV.png" group-title="🔹Music",Pulse Rock
 https://dotfvxkfj90ca.cloudfront.net/programming/pulserocknew/chunklist.m3u8?token=b7bb9c08-d593-48a2-bfd7-33018b14b3e5&streamSessionId=ba355f08-3131-4759-8486-06cb1a3b6a9a&code=TELEATLANTIC&expires=1740700800000&playUrl=true&ctrl=1ea95bb1f349796e630acdfb68d98c14daa1f7a6efae55f7f8de0c78c46486fec8dff525fb500aed030f0e29790d82e84550600a9bab5831739e5162e63bf604
