@@ -1956,8 +1956,13 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Discoveryscience2/default/manifest.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/501/default_primary.mpd
 
-#EXTINF:1 tvg-logo="https://i.postimg.cc/zG232Hbb/Discovery-Life-Polska.png" group-title="🔹Documentaries",Discovery Life
-http://s.rocketdns.info:8080/monstercable/Dq6jjknxCr/2597
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zG232Hbb/Discovery-Life-Polska.png" group-title="🔹Documenraries",Discovery Life
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvnow.st/|referrer=https://tvnow.st/|Origin=https://tvnow.st|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvnow.st/","referrer":"https://tvnow.st/","Origin":"https://tvnow.st","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://cache0.wonvt.st/live/04jtyrz0krzod10e5j0fe/master.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKSTN6Jsa-CFJyQgIbXo9zJr4RXw__sPNcfFwevxGOYB3oDjLSShFXcT4s0vv6rvWayqaQraMPfUb2qUjXKPPgb1NIE103MhVFx2t_QR0k0BnHzhbp1uLpevZpsPTKtLiNugExzsqGL-5Ai8bBAk62a0lJN1j7dlz4dkvipomesjkl4hHN237WEB4QUKL7/s1600/91559.png" group-title="🔹Documentaries",Love The Planet
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
