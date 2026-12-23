@@ -1956,7 +1956,7 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Discoveryscience2/default/manifest.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/501/default_primary.mpd
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zG232Hbb/Discovery-Life-Polska.png" group-title="🔹Discovery Life",Discovery Life
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zG232Hbb/Discovery-Life-Polska.png" group-title="🔹Sports",Discovery Life
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-origin=https://tvnow.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
@@ -2275,13 +2275,13 @@ https://jmp2.uk/plu-685aa802fb6023de7cc56357.m3u8
 #EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJv_7NRVSwd8qdQIqiObiaQA5zrg6oFsTVDK5pmo7dTyjFZrLgCz69wsQt1AzNoZK-tqG17NoFUuLf1cUhNTMOjetnz6LRw0pmiyrKhjTy5f_90qy7rX7-t_iKun09jm6hLgN6dTygGbJYV_3BS5JTUo_ljMiTy9wRihrw5woTPcn4cBbE7ubnAqqcqln4/s1600/92068.png" group-title="🔹Sports",Professional Fighters League
 https://d856dff4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U3BvcnRzVHJpYmFsLWdiX1BGTE1NQV9ITFM/playlist.m3u8?ads.wurl_channel=1309
 
-#EXTINF:-1 tvg-id="FTF.us"  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj34f9K_go8oFi8PP8UyBFUk-lenVGr7JTZn9L_xI4j6yyAXoVwKVe9psOzK_x8cGFo0XOwKg67LssuIVqse1GfjebffeCYsTF-QCxB7Pz0NvddYDAqew2_iYJfK7cCOr3IzKn2ZGVPzoqiIdbsptzaAVIPsaO2cExE6dYMTNHIds8YXiszvcEe8QfdBu78/s780/81358.png" group-title="🔹Sports",FTF Sports
+#EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj34f9K_go8oFi8PP8UyBFUk-lenVGr7JTZn9L_xI4j6yyAXoVwKVe9psOzK_x8cGFo0XOwKg67LssuIVqse1GfjebffeCYsTF-QCxB7Pz0NvddYDAqew2_iYJfK7cCOr3IzKn2ZGVPzoqiIdbsptzaAVIPsaO2cExE6dYMTNHIds8YXiszvcEe8QfdBu78/s780/81358.png" group-title="🔹Sports",FTF Sports
 https://d305d0233e434638bc8be2ce61a28e3c.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_FTFNextUS/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GloryKickboxing" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirWxgXVynNggW7AmbPzHX3IE4F-alVim6-5NBlCUK7e5HtF9f4RYYY2xPRWeRb-guc_fxzobJC-mh5_vyQS3stTpXbxa-ciILJnCyln7i2GUj1rui4FdYG1r1rx-WZTQoNVkMpS2rgHHdmwKNikYuLtOQs_7B7TsE4IiWPjtOoYLlX5rgHqNF_dVmkdkL7/s270/80750.png" group-title="🔹Sports",Glory Kickboxing
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitZPTIQfoaU1Mg8we5Vr1_npJeTkA88sxnjDj1W053TiWoBQn48ifw0LyvSqY0BqUGm6Xo9ruMQjwzt0vecfoZUPP__oL5XyzBAqgpXyJgk7t8MXH9myiL3PG30uQWmsIagj-ubERGrUlVekq-e6NpfNVN-7Ik-bFEyLLgBhXU5sSkXdAu3M2KkZ-hdB8R/s1600/92073.png" group-title="🔹Sports",Glory Kickboxing
 https://6ada88b3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U3BvcnRzVHJpYmFsLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8?ads.wurl_channel=1360
 
-#EXTINF:-1 tvg-id="HappyKids.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-Cw1AB0JJKVrRYyL5t6I0Ya6G0InQPbKbKQLs7cnuVOpuhr1_6VH5mPcfFliqlD_BFV05ohyphenhyphenwdSFrVdhJyyqgYL9FnT6mctCVBD3AoK5lJddgTOIL4xrL2y_Tbb28-V-qBhW-QxQ_EiadUnQ4x7wtevK4P43OOW-JU9nkgSzQ2-9OGIAok7GM3i4impRn/s362/87496.png" group-title="🔹Sports",Pluto TV Sports
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-Cw1AB0JJKVrRYyL5t6I0Ya6G0InQPbKbKQLs7cnuVOpuhr1_6VH5mPcfFliqlD_BFV05ohyphenhyphenwdSFrVdhJyyqgYL9FnT6mctCVBD3AoK5lJddgTOIL4xrL2y_Tbb28-V-qBhW-QxQ_EiadUnQ4x7wtevK4P43OOW-JU9nkgSzQ2-9OGIAok7GM3i4impRn/s362/87496.png" group-title="🔹Sports",Pluto TV Sports
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=pluto-tv-us
