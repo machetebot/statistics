@@ -2256,6 +2256,12 @@ https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDOU5WxTJeU2a-8xh9K9D-dv-V10ftfQpEB-8OCqUTa3sllNQy-dujKPXB6ZLBLj9QLnvwAFIytxUhklcmkPcQBMiNNSDQij_KdBq3iQVd3C4H5CIFTmJZ4iKkWTJ43Y5ca_Dh03adx7Y3VXIQj0WhnifvuyMJq1nrbo44U_D0ZmAbpizbmjJz6joHm2RD/s1600/92071.png" group-title="🔹Sports",Hard Knocks
 https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/fjaee/fctv/master/images/ch_fight_plus.webp" group-title="🔹Sports",Fight+
+https://amg19223-amg19223c6-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c6-amgplt0351/playlist.m3u8 
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheLhoC5RtQubiGC2oiZdgibKWNuJ7c27PFu76dCvS5a0Kwp1Xry86ukkG52I-yPgYnKlTdJ1cfLgllB7QI0TojzWSZu80kEWxcG845Zq_Hj7jNnD-ztWP_9W5GtoTV8HXV1IYe8lL32FQGMO8OGiT694hgyarovWHaBrDQzxIzosd1IjNECv8NkBIVioLZ/s1600/91119.png" group-title="🔹Sports",Fighter
+https://rogoproxy.xyz/ru1.plist.link:3355/RNaoWLSkV5b6036/tracks-v1a1/mono.m3u8?token=ktSlluyLH7abBHsNCf4k1_h-4nDquinpDueLvG1LglPH9wqfI0rrTk2lX7eMHy8J.zmeich
+
 #EXTINF:-1 tvg-id="wwe0100foxsportspremium" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJtza8J-2oy9X6oKR7zX3aDj-5Rgf6mk-vWEccnWKoRt5qOgQKs9p51lKHDbdRePOUQwMjVSayh1nU6spLe5ERzJDS26ispSEnDo7qV9E-IaA9D4CZCx97TNPfZcoNEUTscgYIlyNWzE_RGcUI9MjIUd8LyOfSGcpswk6GZdeyIzlBivqw7CfZeSYPluA8/s250/80741.png" group-title="🔹Sports",Budo Sento Championship
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
@@ -2311,15 +2317,6 @@ https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/playlist/amg00966-
 #EXTVLCOPT:http-origin=https://mnogotv.com/tv/boks-tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://cdn.mnogotv.com/s/3/tp1zry/a/oolNA3HYqZwctxHzTDx61Q/Nu0ASWWpoiDMLf9UsBPw-_QEtRHruk4fJDCkFjFllavmzKLfL5Bxfg_XxnYBs1d1zZ-i-YoWX0zX6X_8yZZSeAwJ5kcvI4zvPS6JHmr61n96QMj1v03kpuQ4UJxzqSpDjktCXtgVoBlvWl2S8edkxIN08ENRwRCcHBMP5r7iXJcLHkUC_rl-Cav_Uuu49dBtrJOJ0IXiOltvkyWgNGiRZnTBvirt3V80sti5oKsQ1LaxzA
-
-#EXTINF:-1 tvg-id="Fightplus" tvg-logo="https://raw.githubusercontent.com/fjaee/fctv/master/images/ch_fight_plus.webp" group-title="🔹Sports",Fight+
-https://amg19223-amg19223c6-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c6-amgplt0351/playlist.m3u8 
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheLhoC5RtQubiGC2oiZdgibKWNuJ7c27PFu76dCvS5a0Kwp1Xry86ukkG52I-yPgYnKlTdJ1cfLgllB7QI0TojzWSZu80kEWxcG845Zq_Hj7jNnD-ztWP_9W5GtoTV8HXV1IYe8lL32FQGMO8OGiT694hgyarovWHaBrDQzxIzosd1IjNECv8NkBIVioLZ/s1600/91119.png" group-title="🔹Sports",Fighter
-#EXTVLCOPT:http-referrer=https://mnogotv.com/
-#EXTVLCOPT:http-origin=https://mnogotv.com/tv/match-boets/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://cdn.mnogotv.com/s/3/tp27q6/a/p9xM-uceMxt8iij85OhM4w/SE8JXzWcxwhgU8ZFycCxBuJaLN4mTgYUbXg6MyWx3fmDh3c87H_if71c350Zq8yL8ap40mlosf0iSnLJZaIGeCYwVKxIj0DgbRh7gdD2_7hgrOs1dNxTOAwANoHnvMFeAWWE_V-W9VF-gt-HGP9ypJGNbxg9Cst6ZZQHeLP_cDM9KnpYcpvqoBiGNO91IgXpc2wVjyBZ0tTqQGNhrmJGaiLy_n5x0HXvseBnVPclrSlmwA
 
 #EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim8a4MGeauu7lBlKsN0H0mvx4txbUIyFpjpeAapFEjGsQgAYMH8KPXlUObfphMT-mnbTphRA61ViKdROBYY_og3OWc-Nd8Va52qZdoHzPm0lgSiJ_0UxqZQIof0t8XUUaJUqWyxPGb9OlZBplEQ0m_waZov7OGJkVtB3LQ1gl9_o34n2tiV3M5JK9KSEqu/s759/80776.png" group-title="🔹Sports",Fite
 https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
