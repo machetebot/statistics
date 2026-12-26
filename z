@@ -4070,10 +4070,10 @@ https://tvizle.tr/api/yayin?c=music-information-channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=mtv-rocks
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Fs5KsKXX/Surf-Roots-TV.png" group-title="🔹Music",Surf Roots
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitFrzbbwz728J0T1PdPicm3tWW1Ryu4GwlPAyKwePdtJhEjXUOqCkM6ybTIx32W5_b8yiAdhaaNrodANQ4L2bd1Y3Xkam7bKcA79D9SmLArLWVLjKXMkyKQ8OEE7e_JQkzKtC7cv57o0wyh7ZsdCkQooh7Pv-_D779pDLUcfKCBXeLkw2YEoHUUMBSHOBl/s1600/92158.png" group-title="🔹Music",Surf Roots
 #EXTVLCOPT:http-referrer=https://surfroots.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-https://livechannel.mdc.akamaized.net/stitch/livechannel/1314/master.m3u8?channel=live_stream_1314
+#EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
+https://livechannel.mdc.akamaized.net/stitch/livechannel/1314/master.m3u8?channel=live_stream_1314|X-Requested-With=XMLHttpRequest&Referer=https://surfroots.tv/
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibxZrI-q3x2qQO_eR_9iaAwHms-DudzyCGNRVpLdikVVDL6eAcWBIG8rk0eAgvj77muKECngixTB2bD00m-bDJyvwFcwUamoMtQsrVFNrdqRoWCyvvOt52kFHKV9H5TDIthkv5cOUD15_LOztAplGGD4gmR0AaCZ4bZEQOfFC7b6AB5kp3_4-x09IfzgvA/s1600/92080.png" group-title="🔹Music",Reggaeton Music
 https://rpn3.tulixcdn.com/dvrfl07/ushba-t5/tracks-v1a1/mono.m3u8
