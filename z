@@ -4042,11 +4042,9 @@ http://31.77.79.29:8081/hls/Muzyka_2_int/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtYIGgk-ml-sGjbNG13bUi02YAoc8iz4mVE8qqLsu3i9aV2OZYXk3mlBXnwfsCJbovztUX-IS4MC4qkEvWxUHOxdRB4kkyB_W0xIVngNatS2untVnG1e20_svELAmjadBRypVuv_rEJTRlunaShQYRfqCfueg-TzbTPVzk67zy9BzH0I-krnhE6Nrvl8T4/s1600/91501.png" group-title="🔹Music",4Ace Classic Hits
 #EXTVLCOPT:http-referrer=https://www.4ace.tv/
-#EXTVLCOPT:http-origin=https://www.4ace.tv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.4ace.tv/|referrer=https://www.4ace.tv/|Origin=https://www.4ace.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.4ace.tv/","referrer":"https://www.4ace.tv/","Origin":"https://www.4ace.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
-https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/JCK572F1W9G64M5LPR44/hls3/now,-1m/m.m3u8
+#EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/JCK572F1W9G64M5LPR44/hls3/now,-1m/m.m3u8|X-Requested-With=XMLHttpRequest&Referer=https://www.4ace.tv/
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMgxz21alSUIrHVhsEOjezLHc6t4ivZzco_WbInEX5_BGDHlxLzYeITRhf-yTaQ-_dqDmaHfnw9dF1ya950n9wqbPV6uDXeEchXCAOEJlYmPAJe6bdBDGc3FLjEilpRchJ6l3-2p4IQ7vDj7kgIRfr440Sw4zg0Zo38SZLlMiSS36RN2JrK-HOCkPMHysz/s1600/91562.png" group-title="🔹Music",Life TV
 https://lifetv.bitflip.ee/live/stream1.m3u8
@@ -4073,6 +4071,7 @@ https://tvizle.tr/api/yayin?c=mtv-rocks
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitFrzbbwz728J0T1PdPicm3tWW1Ryu4GwlPAyKwePdtJhEjXUOqCkM6ybTIx32W5_b8yiAdhaaNrodANQ4L2bd1Y3Xkam7bKcA79D9SmLArLWVLjKXMkyKQ8OEE7e_JQkzKtC7cv57o0wyh7ZsdCkQooh7Pv-_D779pDLUcfKCBXeLkw2YEoHUUMBSHOBl/s1600/92158.png" group-title="🔹Music",Surf Roots
 #EXTVLCOPT:http-referrer=https://surfroots.tv/
 #EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 https://livechannel.mdc.akamaized.net/stitch/livechannel/1314/master.m3u8?channel=live_stream_1314|X-Requested-With=XMLHttpRequest&Referer=https://surfroots.tv/
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibxZrI-q3x2qQO_eR_9iaAwHms-DudzyCGNRVpLdikVVDL6eAcWBIG8rk0eAgvj77muKECngixTB2bD00m-bDJyvwFcwUamoMtQsrVFNrdqRoWCyvvOt52kFHKV9H5TDIthkv5cOUD15_LOztAplGGD4gmR0AaCZ4bZEQOfFC7b6AB5kp3_4-x09IfzgvA/s1600/92080.png" group-title="🔹Music",Reggaeton Music
