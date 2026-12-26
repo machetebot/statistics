@@ -2544,9 +2544,10 @@ http://stream.mcquack.net/185/index.m3u8
 http://stream.mcquack.net/192/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/jd7GSP2P/e1e.png" group-title="🔹Sports",Матч! Planet 🇷🇺
-#EXTVLCOPT:http-referrer=http://stream.mcquack.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
-http://stream.mcquack.net/1243/index.m3u8
+#EXTVLCOPT:http-referrer=https://1.mediamaniya.site/
+#EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+https://fs.uplink.kz/match_planeta/mono.m3u8?token=WotRT*H!|X-Requested-With=XMLHttpRequest&Referer=https://1.mediamaniya.site/
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Jzd63hsm/match-strana.png" group-title="🔹Sports",Матч! Country 🇷🇺
 #EXTVLCOPT:http-referrer=http://stream.mcquack.net/
@@ -3484,7 +3485,7 @@ https://cdn.mnogotv.com/s/3/tqnc1a/a/pi9b7Y7OPgYKS095BwliEA/nBu5PpiK_PVJUsw6OjGm
 https://river-1.rutube.ru/stream/genetta-315.m9.rutube.ru/Ye56ghNr7sP6JPEfMRH0nw/1781911797/cc1b56aa4955a144f324ad58998513bb/1080p_stream.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg53J3Pc1Hd4rajEz9AoVNUdkMQu6ky8ins3ODnjxu38YqKFehhCnyzezqnZZbBHIP_bwtzvSx8LCPXUBlQv4pSChAL2hBI0lNSwXrhNE8FTyxLL0LHAuiKGY0Qucg2rwnp03DjZEEccnX6AOlL1GcvUZYaR4_z6JEMemHHBoqFKxkZbpjlwEJiVvLu4d91/s2048/80673.png" group-title="🔹Sports",Qaz Sport
-https://r2.awmcdn.link/r2/memfs/sIH55TiMV8lZ-VHAVNexrg:1795912778/06232a64-45a3-4f5d-b89b-70de2d42a750.m3u8
+https://fs.uplink.kz/qazsport_hd/playlist.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYIkArkiC345OrtUNz2Nj-YCvdXAIChgAXkk5iuclZ1ViIZgcTTvyFx3u36TinJ0bTkp60aKNP6BxHlUMW-v94h1EyzE3TK1VENW5RV32WfOcYXZLLSShO2U9yAlr60LB8r2UsHpBe2HkPEW2kuo0-kHSHRA-MZQgfE8nHL1EiqaQcboe2b_6UCDXlZPox/s2048/80675.png" group-title="🔹Sports",AstraKhan Sport
 https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8
@@ -3911,7 +3912,7 @@ https://af43eb9a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://sporio.tv/api/proxy?url=https://pb-7zbm16kmdn8iw.akamaized.net/v1/aenetworks_forgedinfire_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtBQmvReJyzK82GBoU4zN3yYuxErmbZkvQ4DLcOBFWBBttnfXershFvBs_CpLUB7KMZu6oED0pWe59UH1W6PmPwDaJnTxzB0ejAZFGI30sLwOlKdR9Y8oD_l8T4KVlNc9whDaqFXNigh6x5Y0VyqvaaHtfrmeQ-XzryY9znrpgwo2YtpOfIVxXJsHWPqNk/s1600/91729.png" group-title="🔹Entertainment",Pawn Stars
-https://sporio.tv/api/proxy?url=https://pb-jo4rx96uyjcxx.akamaized.net/v1/aenetworks_pawnstars_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+https://sporio.tv/api/proxy?url=https://pb-jo4rx96uyjcxx.akamaized.net/v1/aenetworks_pawnstars_1/samsungheadend_us/latest/main/hls/playlist.m3u8 
 #https://jmp2.uk/stvp-US300003S3
 
 #EXTINF:-1 tvg-id="HardcorePawn.uk" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfTlahT150U5Ac4c5SM-JR1js-eFl1Qn0sdiHP2kQTVVnikeEjf7jOnkBdQXA68BZxpOwBq-k0-yfO3ifBKxIkIV9gbjPhaLyQZIrnw_R_-GujT2KeoJI6mV72tXPoIZsa5lamyVK07IxGoTUVjr3W30q19opxolah5NDDehgW09jfLDQn7uKLGaUkwh-d/s1600/91734.png" group-title="🔹Entertainment",Hardcore Pawn
@@ -5213,6 +5214,9 @@ https://bonappetit-samsung.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 channel-id="" tvg-logo="https://i.postimg.cc/W1xNvf9x/SBS-Food-logo-svg.png" group-title="🔹Kitchen Show",SBS Food
 https://i.mjh.nz/.r/sbs-sbst.m3u8
+
+#EXTINF:-1 channel-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhF-qqQKR-lADGE979ZIQOZu0VHF87F32mAxAVOak6iAWDtplADiIyR5vrgTptjy-7q5R6TNE-y42oNzTiJm-j71B1LOd13GThaRWekWK3pkom408DhQb_e0czcwzO73se39FkwbS7RoDb2lkbxn51lkRD8DsU6Gi3orv1V1UF8uKYZUfAk7NgeJGN05fzE/s1600/92164.png" group-title="🔹Kitchen Show",PBS Food
+https://sporio.tv/api/proxy?url=https://d3w43rc3ob044a.cloudfront.net/PBS_Food.m3u8
 
 #EXTINF:-1 channel-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRz59rjpa8wF7jRyQnYD4TOMYBuT6z0sYPAD7yuJL1v9I3UlBKfOWtZ1Sjl1oCKL818mP_BZhc2FZsrgSNksQWAFGdPiJvb214220T8UAbal_G6ECsc95oO_LyWzvpTKtXuYo3_Cgr77aTQNIZkVS90nsKV1Wegci2NnyNG_sJrq2PcwXq6JSAtXCMIqN4/s1600/91778.png" group-title="🔹Kitchen Show",BBC Food
 https://d74d877d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDRm9vZF9ITFM/playlist.m3u8
