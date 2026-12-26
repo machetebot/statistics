@@ -2645,6 +2645,9 @@ https://tvizle.tr/api/yayin?c=nbc-sports-now
 #EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsUZrN459A73DwuNLtYlUDZFttg6wZ5vs2PD-Fb-FoVK0S2CvyanzLqLT3M7t4uGYwNjmMES3QGHKAd-xwIknppkigsSRJcWahp5JhB-itDYP3_z-DM75oJleZc3NERWKFTaaKt4H6WDC1FbggeWwifiHekax0HIJXfn7PA2s-aUWRgIvGJuWqT-MTwT37/s1600/91980.png" group-title="🔹Sports",Fubo Sports Network
 https://sporio.tv/api/proxy?url=https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-my80mdopn16vn.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=USAJ2200023Z0
 
+#EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcFcQc3oWjKup_Zcm543k4otbe5GlRWi-yPViX2bhUE3VoDOGMBnKOEyNXQ0EQ2KyWcfbgsOdDd9iE-zDTmjrBQaczsllZQnLu_5OFkpkn7oThwD2wshiLGtEysfDF6Bg9tiCHKscS1uNVFmiu_fTjvIjGp8aqE_G2fEGpPXDVVkL0ySIeQ6-2nLLtyDBi/s1600/92171.png" group-title="🔹Sports",Roku Sports Channel
+https://sporio.tv/api/proxy?url=https://d3ialx0k0mla2a.cloudfront.net/Roku_Sports_Channel.m3u8
+
 #EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfrsfHxnIpTIhHLhLDHF5K9KCmSien4AM5GlOtReqxwXz8lBcx8cTzvnLAgNAyuG-nppMKTTpfHCwvxMgbJItN4ZzB2V0BBdedkm1H9q9FMcJaO4tm3kxvzDUFIJ-uxlyIFTEyrdQQOzk0HyoE_URV38uM8McQw3_mIj-hmdTJKzlBomWix3TtjkEH27lD/s1600/91969.png" group-title="🔹Sports",RyZ Sports Network
 https://sporio.tv/api/proxy?url=https://amg27125-amg27125c1-amgplt0022.playout.now3.amagi.tv/playlist/amg27125-amg27125c1-amgplt0022/playlist.m3u8
 
