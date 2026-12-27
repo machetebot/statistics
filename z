@@ -2068,7 +2068,7 @@ https://alpha.tv.online.tm/hls/ch004_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEia-JWyCIQt2EOnTCt_dBN4FTFNvaOJVzmGbIAcs17r_GwBNEHKoLflEo6yuQiYa5Z-6fan8hKyTpxcmJd71s1lS7JIjBO6CFL5yBjh0ga3W-cbkTmJIitWkAbKhfDrXYRhS8uVmjmjQ1lE5Z4Ylesginj6q30MOM167Xy1GMhx2XL-Q60uEpZQgx-mWpz5/s2048/80669.png" group-title="🔹Sports",Oman Sport
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR-52lSRq1XpWH5sxZzdnM3UEpWRh9daapBeHFTbAaK6xxFk5wf9lhc_G0wa4eZynYpPjFgN8NcCtz6vZ6-Ltz_F6a6w-845ULo8nLmjNNxAiVeq-vbmnLc-AV9wRj0RaQBgluGhhFoWlmaI0OvvdDkwkrFr_FWz-R2NLScXG2VdjXUQElV-Fx6D6-UBb5/s1600/90758.png" group-title="🔹Sports",Udar TV
+#EXTINF:-1 tvg-id="ufc" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR-52lSRq1XpWH5sxZzdnM3UEpWRh9daapBeHFTbAaK6xxFk5wf9lhc_G0wa4eZynYpPjFgN8NcCtz6vZ6-Ltz_F6a6w-845ULo8nLmjNNxAiVeq-vbmnLc-AV9wRj0RaQBgluGhhFoWlmaI0OvvdDkwkrFr_FWz-R2NLScXG2VdjXUQElV-Fx6D6-UBb5/s1600/90758.png" group-title="🔹Sports",Udar TV
 #EXTVLCOPT:http-referrer=https://telek.online/
 #EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
 https://r2.awmcdn.link/r2/memfs/H9VDesY1z372JN2tA5spig:1798406699/34d3e7f6-6bbe-406e-bf70-2442b9cfc023.m3u8|X-Requested-With=XMLHttpRequest&Referer=https://telek.online/
