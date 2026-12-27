@@ -2551,6 +2551,14 @@ https://sporio.tv/api/proxy?url=https://amg00627-amg00627c16-samsung-nz-2811.pla
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9yHcVvacO_Y_7NLOQ_BHoUf6SnmSmln8VGBd6Kt5Pf1WWZ-6ECv1oHPxcXHvTJXY19YfEB-VRR0q9Dwcn5vCcbUgZHfmT7edCtD9Eusdf7a5DWZMiL2Fs3ENfGpxHsyLFsnypOSKT9E1iMqcPsmEycUDqudpObgHE6cSklIX8AZXildrcQD5psdRKtKsx/s1600/91758.png" group-title="🔹Entertainment",Alone
 https://sporio.tv/api/proxy?url=https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoGqo62YTFl_4mXiHXyVGDz71ini1kr_Tghp02bbZlPvtzVTGIqMDRipsR0uTpImdpb3HrV1MbKYUh-e1rWQPk0BY7P_CHCuaC_oNGY7yqoydLpgQIqNiJS4_XbUHW7lf0W5KlTIgEgzD5LURVWgai1b5310nFc0_K-DbHDgn1nMulM3HqxdQXEd2UQIeG/s1600/92221.png" group-title="🔹Entertaient",Ink Master
+#EXTVLCOPT:http-referrer=https://tvizle.tr/
+#EXTVLCOPT:http-origin=https://tvizle.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tvizle.tr/|referrer=https://tvizle.tr/|Origin=https://tvizle.tr|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://tvizle.tr/api/yayin?c=ink-master
+
 #EXTINF:-1 tvg-id="WatchMojo.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm-uvuEnXdCXQBXaLR0YK9D2ibVbkZFP1DprZ3KO_oqtEiq4TZRcA43vUUmkV7683NSsTy8Ovr4Qa9CzoYEgqpNcGYrvEqw2Lf3aZ46LFqnWEE1Ssydrx0eEdI5oqoy9TqG6YELXTyHdjAd7Bwo6xBGm2NaORH7zLG0yDc0_QUBBUHpv17MThHJ-j8F9kV/s1600/91735.png" group-title="🔹Entertainment",WatchMojo
 https://3649884182d1462a9cada0264c1a0d57.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/TeleUp_WatchMojo/playlist.m3u8
 
