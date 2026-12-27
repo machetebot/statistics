@@ -4614,55 +4614,55 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/p
 #EXTINF:-1 tvg-id="EuroIndieMusic" tvg-logo="https://i.postimg.cc/1XYdKcvs/5a60383c8410edb0ba40414b0d3a67b53a50bed911b1618cf9ae4c7871db4dd2.png" group-title="🔹Music",Euro Indie Music
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TropicalMusic" tvg-logo="https://i.postimg.cc/8zgFzbrC/Tropical-Music.png" group-title="🔹Music",Tropical Music
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/8zgFzbrC/Tropical-Music.png" group-title="🔹Music",Tropical Music
 https://59a564764e2b6.streamlock.net/vallenato/tropical/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CoolSummer" tvg-logo="https://i.postimg.cc/3w2kBb7K/Cool-Summer.png" group-title="🔹Music",Cool Summer
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3w2kBb7K/Cool-Summer.png" group-title="🔹Music",Cool Summer
 https://d2hzqddebd4oer.cloudfront.net/csts.m3u8
 
-#EXTINF:-1 tvg-id="BokRadio" tvg-logo="https://i.postimg.cc/fb0MPPHF/BOKTV.png" group-title="🔹Music",B O K
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/fb0MPPHF/BOKTV.png" group-title="🔹Music",B O K
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=boktv
 
-#EXTINF:-1 tvg-id="MuzzOne" tvg-logo="https://i.postimg.cc/3r4dkRd5/Muzzone-TV.png" group-title="🔹Music",MuzzOne
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3r4dkRd5/Muzzone-TV.png" group-title="🔹Music",MuzzOne
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 
-#EXTINF:-1 tvg-id="EBSMusica" tvg-logo="https://i.postimg.cc/5yfhLLvL/EBS-Musika.png" group-title="🔹Music",EBS Musica
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/5yfhLLvL/EBS-Musika.png" group-title="🔹Music",EBS Musica
 https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
 
-#EXTINF:-1 tvg-id="LiveXLive" tvg-logo="https://i.postimg.cc/9fw3Pck5/LIVEx-LIVE.png" group-title="🔹Music",LiveXLive
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9fw3Pck5/LIVEx-LIVE.png" group-title="🔹Music",LiveXLive
 https://livestream.liveone.com/lc1/p1.m3u8
 
-#EXTINF:-1 tvg-id="SpectraTV" tvg-logo="https://i.postimg.cc/wjpxY2D6/Spektra-TV.png" group-title="🔹Music",Spectra
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/wjpxY2D6/Spektra-TV.png" group-title="🔹Music",Spectra
 https://fl1003.bozztv.com/ushba-t1/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="DeluxeMusic" tvg-logo="https://i.postimg.cc/gJHNDJp2/Deluxe-Music.jpg" group-title="🔹Music",Deluxe Music
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/gJHNDJp2/Deluxe-Music.jpg" group-title="🔹Music",Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 
-#EXTINF:-1 tvg-id="BridgeTV" tvg-logo="https://i.postimg.cc/SQGDdN85/Bridge-Hits-TV.jpg" group-title="🔹Music",Bridge Hits
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/SQGDdN85/Bridge-Hits-TV.jpg" group-title="🔹Music",Bridge Hits
 http://31.148.48.15/Bridge_TV_Dance/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="XiteHits" tvg-logo="https://i.postimg.cc/vTt4ZK7M/XITEHits.png" group-title="🔹Music",Xite Hits
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTt4ZK7M/XITEHits.png" group-title="🔹Music",Xite Hits
 https://xite-hitsuk-lg.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="InfinityHubTV" tvg-logo="https://i.postimg.cc/63Hy8hWz/Infinity-Hub.jpg" group-title="🔹Music",InfinityHub
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/63Hy8hWz/Infinity-Hub.jpg" group-title="🔹Music",InfinityHub
 https://fl1001.bozztv.com/ushba-t2/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="VevoTV" tvg-logo="https://i.postimg.cc/2yvvw9nC/VEVO(0).jpg" group-title="🔹Music",Vevo
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/2yvvw9nC/VEVO(0).jpg" group-title="🔹Music",Vevo
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8
     
-#EXTINF:-1 tvg-id="15+" tvg-logo="https://i.postimg.cc/C5fw0ntF/15-Music.png" group-title="🔹Music",15+ Music
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/C5fw0ntF/15-Music.png" group-title="🔹Music",15+ Music
 https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
 
-#EXTINF:-1 tvg-id="89ARadioRock" tvg-logo="https://i.postimg.cc/VkSJhtzG/89-A-Radio-Rock.png" group-title="🔹Music",89A Radio Rock
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/VkSJhtzG/89-A-Radio-Rock.png" group-title="🔹Music",89A Radio Rock
 https://24463.live.streamtheworld.com/RADIO_89FM_ADP.aac?dist=site-89fm&_t=1794321195210
 
 
-#EXTINF:-1 tvg-id="LFM" tvg-logo="https://i.postimg.cc/t704YBCh/LFM.png" group-title="🔹Music",LFM
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/t704YBCh/LFM.png" group-title="🔹Music",LFM
 http://wms.shared.streamshow.it:80/canale51/canale51/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RetroMusic" tvg-logo="https://i.postimg.cc/QMN5SrSR/Retro-Music.png" group-title="🔹Music",Retro Music
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/QMN5SrSR/Retro-Music.png" group-title="🔹Music",Retro Music
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.71 Safari/537.36
 rtmp://vkvsd60.okcdn.ru/playback/9665769450423?stkn=zRvwA3bWiW45_m-XHoQ-te_jBf7bff-1xC6GRhxRhhN0OhFpORyj4e1e18sQ-ID_-2gbBHWshLE&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
@@ -4670,28 +4670,28 @@ rtmp://vkvsd60.okcdn.ru/playback/9665769450423?stkn=zRvwA3bWiW45_m-XHoQ-te_jBf7b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36
 rtmp://vkvsd32.okcdn.ru/playback/2398595197786?stkn=YEZtMqdKlBjnm7E1LAETRcWo3Y2gcsGHJdb7hBImTVKyPXs2w5ZyXEmMjhbiI6C3IrkHN3X7beQ&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:-1 tvg-id="VibeCTFM" tvg-logo="https://i.postimg.cc/bNv0190J/Vibe-CT-105-1FM-Official-Logo.png" group-title="🔹Music",Vibe CT
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/bNv0190J/Vibe-CT-105-1FM-Official-Logo.png" group-title="🔹Music",Vibe CT
 https://cdndirector.dailymotion.com/cdn/live/video/x9mo8iu.m3u8?sec=FKe4m0qkkKKzPPyteWuMpDylk2M6XEvbm5csyLVUE3jfaz160lY67QQDmj4No3bL5KGWiDYSFJfvDOxmFAFtnw&dmTs=185511&dmV1st=f85ae254-7ab2-44e7-9129-69e5bc0e451c&download=1
 
-#EXTINF:-1 tvg-id="SpiritTV" tvg-logo="https://i.postimg.cc/Kz41D32k/Spirit-TV.png" group-title="🔹Music",SpiritTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Kz41D32k/Spirit-TV.png" group-title="🔹Music",SpiritTV
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/tracks-v3a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="Radio CapitalTV" tvg-logo="https://i.postimg.cc/gjv48KYj/Radio-Capital-TV.png" group-title="🔹Music",Radio Capital
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/gjv48KYj/Radio-Capital-TV.png" group-title="🔹Music",Radio Capital
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVM3" tvg-logo="https://i.postimg.cc/5tYrjLFC/TVM3.png" group-title="🔹Music",TVM3
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/5tYrjLFC/TVM3.png" group-title="🔹Music",TVM3
 https://edge12.vedge.infomaniak.com/livecast/ik:tvm3/manifest.m3u8
 
-#EXTINF:-1 tvg-id="KralPop" tvg-logo="https://i.postimg.cc/3J5SW3tP/kral-pop-tv.png" group-title="🔹Music",KralPop
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3J5SW3tP/kral-pop-tv.png" group-title="🔹Music",KralPop
 https://mn-nl.mncdn.com/dogusdyg_kralpoptv/dogusdyg_kralpoptv.smil/chunklist_b496000.m3u8
 
-#EXTINF:-1 tvg-id="Our Vinyl" tvg-logo="https://i.postimg.cc/LsQjQ6CF/Our-Vinyl-TV.png" group-title="🔹Music",Our Vinyl
-https://d2bs6p84qq6krv.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OurVinyl/459.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/LsQjQ6CF/Our-Vinyl-TV.png" group-title="🔹Music",Our Vinyl
+https://d29rvfbwwm1vce.cloudfront.net/scheduler/scheduleMaster/459.m3u8
 
-#EXTINF:-1 tvg-id="Playing For Change" tvg-logo="https://i.postimg.cc/d321tj5G/Playing-For-Change.png" group-title="🔹Music",Playing For Change
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/d321tj5G/Playing-For-Change.png" group-title="🔹Music",Playing For Change
 https://ssai.aniview.com/api/v1/hls/streams/sessions/499207ce86544432859522bf70c7700c/media/index.m3u8/0.m3u8
 
-#EXTINF:-1 tvg-id="DanceHits80" tvg-logo="https://i.postimg.cc/15Zs054h/Dance-Hits80.png" group-title="🔹Music",DanceHits 80
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/15Zs054h/Dance-Hits80.png" group-title="🔹Music",DanceHits 80
 http://dancehits80.denvs.ru:8080/index.m3u8
 
 #EXTINF:-1 tvg-id="AfroBeats.af" tvg-logo="https://i.postimg.cc/KcVYKFgs/Afro-Beats.jpg" group-title="🔹Music",Afro Beats
