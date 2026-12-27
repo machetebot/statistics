@@ -810,7 +810,7 @@ https://rogoproxy.xyz/ru1.plist.link:3355/RNaoWLSkV5b820068/tracks-v1a1/mono.m3u
 #EXTINF:-1 tvg-id="UFC.us" group-title="🔹Sports" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtndCJ0MM_gSz4SQXBEsHQ_O0P5oewpfGxrhWkRW1kCDXu6138Rj3wRbhHf65lX2YtqDg0ySV67WGM7fouQi8YV4zNPc3enbvJgODrkUmYe4diaLR6rk9D4W5ujgwZOrB2aD-c1WTnbRt5EPzCAGCRMrnQaSVltiI2ACpPYNpWgBOPDroGFtIE6f5yFjSN/s1920/80732.png",Ultimate Fighting Championship
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="xfc-tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijtam8UNylodzlCdbD1ohXW4blbxuqvWvI5t1laLWkJ7FBcRRoIRzr6tpt30meosdjoPvz79gkpeS6f6Zi8jYqg8hCsb2sdVz1jjo2nFaVkewFx51JeutKBLm1VehBRSsdn7YCOA62JkKfkTvYC0oM96sB-zfldFlDooNDLN1UOCdAJIcwEJ0gPJ_LG0lE/s219/80735.png" group-title="🔹Sports",Xtreme Fighting Championship
+#EXTINF:-1 tvg-id="XFCTV.us@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijtam8UNylodzlCdbD1ohXW4blbxuqvWvI5t1laLWkJ7FBcRRoIRzr6tpt30meosdjoPvz79gkpeS6f6Zi8jYqg8hCsb2sdVz1jjo2nFaVkewFx51JeutKBLm1VehBRSsdn7YCOA62JkKfkTvYC0oM96sB-zfldFlDooNDLN1UOCdAJIcwEJ0gPJ_LG0lE/s219/80735.png" group-title="🔹Sports",Xtreme Fighting Championship
 #EXTVLCOPT:http-referrer=https://cdniptvpotok.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2351
@@ -1483,8 +1483,11 @@ https://tvizle.tr/api/yayin?c=eurovision-sport
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/sxK0cBbY/Vital-Sport-Drive.png" group-title="🔹Sports",Vital Sport Drive
 https://tv.a21network.ru/stream/37909/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/d0qqNFX9/TVRI-Sport-HD-(2019)-svg.png" group-title="🔹Sports",TVRI Sports
-https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD-avc1_2500000=10004-mp4a_96000=20002.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigMCuVK84WZrH04ClnuUDpu-8-uNePuwLYebMslV83RXYqAk75e7s6B6CN57g_nsp3vZOQXVWHVrFWyNXZHF7hyphenhyphen1seHoRjR64Px69sXmjHfuy2_tyd4-nkaO7bx71vaPTRj7B6dVea5DixAxUdN1fBxRTP2cp3SsWgsI-R379yh3RqDKIDh_pqOfY0LOky/s1600/92218.png" group-title="🔹Sports",TVRI Sports
+#EXTVLCOPT:http-referrer=https://tvri.go.id/
+#EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8|X-Requested-With=XMLHttpRequest&Referer=https://tvri.go.id/
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMmjVQbM/TVR-Sport-Logo-2023-svg.png" group-title="🔹Sports",TVR Sport
 #EXTVLCOPT:http-referrer=https://canale-tv.net/
