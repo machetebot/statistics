@@ -2070,9 +2070,9 @@ https://alpha.tv.online.tm/hls/ch004_720/index.m3u8
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR-52lSRq1XpWH5sxZzdnM3UEpWRh9daapBeHFTbAaK6xxFk5wf9lhc_G0wa4eZynYpPjFgN8NcCtz6vZ6-Ltz_F6a6w-845ULo8nLmjNNxAiVeq-vbmnLc-AV9wRj0RaQBgluGhhFoWlmaI0OvvdDkwkrFr_FWz-R2NLScXG2VdjXUQElV-Fx6D6-UBb5/s1600/90758.png" group-title="🔹Sports",Udar TV
-#EXTVLCOPT:http-referrer=https://mnogotv.com/
+#EXTVLCOPT:http-referrer=https://telek.online/
 #EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
-https://cdn.mnogotv.com/s/3/tqnc1a/a/pi9b7Y7OPgYKS095BwliEA/nBu5PpiK_PVJUsw6OjGmKY7N6dJANnptW6DGADTuMz69M4Y_nSdQPJY1TBEMSslLK_50RV8ZpEOF6j5QQ3jMD12YH56pCpncd6GubsFbjWuAL_bKxdRYLW34ZIjkkNDRWZA|X-Requested-With=XMLHttpRequest&Referer=https://mnogotv.com/
+https://r2.awmcdn.link/r2/memfs/H9VDesY1z372JN2tA5spig:1798406699/34d3e7f6-6bbe-406e-bf70-2442b9cfc023.m3u8|X-Requested-With=XMLHttpRequest&Referer=https://telek.online/
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gjhZPJtb/Voleybol-logo.png" group-title="🔹Sports",Volleyball TV
 https://river-1.rutube.ru/stream/genetta-315.m9.rutube.ru/Ye56ghNr7sP6JPEfMRH0nw/1781911797/cc1b56aa4955a144f324ad58998513bb/1080p_stream.m3u8
