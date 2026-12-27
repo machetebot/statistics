@@ -2639,14 +2639,14 @@ https://tvizle.tr/api/yayin?c=hollywire
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=hi-yah
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLsV-DUfmjjTVCZLevOB6eFpVdAndl8pikWMwKRxQsK0xf8RZzZ4Jk-BzXWGPc5ujvSXPtmlsyWsSjhZp7VdXJ3e9NE6B_U9WPK7zRPscwEKv-tzO4Exna198Xcgcdxj3iD69_Sn6XtkXYBNY0shWc2c780H84o0eea_EXX-wZy4ANgebctvFU0unw7yrF/s1600/91504.png" group-title="🔹Music",TVS Music Classic
+#EXTINF:-1 tvg-id="TVSMusicClassics.us" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLsV-DUfmjjTVCZLevOB6eFpVdAndl8pikWMwKRxQsK0xf8RZzZ4Jk-BzXWGPc5ujvSXPtmlsyWsSjhZp7VdXJ3e9NE6B_U9WPK7zRPscwEKv-tzO4Exna198Xcgcdxj3iD69_Sn6XtkXYBNY0shWc2c780H84o0eea_EXX-wZy4ANgebctvFU0unw7yrF/s1600/91504.png" group-title="🔹Music",TVS Music Classic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.71 Safari/537.36
 https://zharlzzz.short.gy/Mclassic
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijVXAaLECo8ymqFdbjG94ehFb58wglEHrR76NA4skboyRNABvypaQgB1ygNpo2ngnj7O4Ehish-boeNZgzr0c8NzvYoFdAAYgzc-Jphyc5VFlON27Cp2ZFhS7twwxD9BIqSMUPmlT9Pef8IsDs64JQdwzNpLmHGXCQU1b_lLY5nNRLtw6v6ScjomjtiyDG/s1600/92131.png" group-title="🔹Music",Classic Hits Channel
 http://31.77.79.29:8081/hls/Muzyka_2_int/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtYIGgk-ml-sGjbNG13bUi02YAoc8iz4mVE8qqLsu3i9aV2OZYXk3mlBXnwfsCJbovztUX-IS4MC4qkEvWxUHOxdRB4kkyB_W0xIVngNatS2untVnG1e20_svELAmjadBRypVuv_rEJTRlunaShQYRfqCfueg-TzbTPVzk67zy9BzH0I-krnhE6Nrvl8T4/s1600/91501.png" group-title="🔹Music",4Ace Classic Hits
+#EXTINF:-1 tvg-id="4ACETVClassicHits.uk" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtYIGgk-ml-sGjbNG13bUi02YAoc8iz4mVE8qqLsu3i9aV2OZYXk3mlBXnwfsCJbovztUX-IS4MC4qkEvWxUHOxdRB4kkyB_W0xIVngNatS2untVnG1e20_svELAmjadBRypVuv_rEJTRlunaShQYRfqCfueg-TzbTPVzk67zy9BzH0I-krnhE6Nrvl8T4/s1600/91501.png" group-title="🔹Music",4Ace Classic Hits
 #EXTVLCOPT:http-referrer=https://www.4ace.tv/
 #EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
@@ -2655,7 +2655,7 @@ https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMgxz21alSUIrHVhsEOjezLHc6t4ivZzco_WbInEX5_BGDHlxLzYeITRhf-yTaQ-_dqDmaHfnw9dF1ya950n9wqbPV6uDXeEchXCAOEJlYmPAJe6bdBDGc3FLjEilpRchJ6l3-2p4IQ7vDj7kgIRfr440Sw4zg0Zo38SZLlMiSS36RN2JrK-HOCkPMHysz/s1600/91562.png" group-title="🔹Music",Life TV
 https://lifetv.bitflip.ee/live/stream1.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/7qkBg5WK/TCN-Logo-1920x1080-300dpi-white-text.png" group-title="🔹Music",The Country Network
+#EXTINF:-1 tvg-id="TheCountryNetwork.us" tvg-logo="https://i.postimg.cc/7qkBg5WK/TCN-Logo-1920x1080-300dpi-white-text.png" group-title="🔹Music",The Country Network
 https://sporio.tv/api/proxy?url=https://playout.solaosmedia.com/live/tcn/ads/master.m3u8
 
 #EXTINF:-1 tvg-id="americancountrynetwork.us" tvg-logo="https://i.postimg.cc/rsJPtbQX/ACN.png" group-title="🔹Music",American Country Network
@@ -2816,7 +2816,7 @@ https://tvizle.tr/api/yayin?c=magic-tv
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmNV5hkEoML02tacVXKZdV47upuu1-WWMiPvfOJCSdv2RtyYn-3YY3BuX_bnuD3_B1DgY7E4qZ4EvVvQb3ncDwZUn5cptfQRE-xTbRkXrfnAg6LxbkRS-Bd18rsuVJ7XJBzLKPbPDMmhxzoF_uWs8Z_oSXut9YhisOxplnyp9xVYRnkjcem03iIR42M3YH/s1600/92119.png" group-title="🔹Music",H!t Music
 https://cronos.mangora1.cfd/hitivi/usergendhh62jfcs5rnd.m3u8|X-Requested-With=XMLHttpRequest&Referer=https://canale-tv.net/
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC6BTzE2gp7vLbSZlPOWA5WsoXaD-TpV21j6nG3cqoBZQpW1Bc8Bo6I0KufHk3aCNZJGHFGev5sPLsoYJn-DeQ7dI7-EwNd-Ba-_72uRkWU4TkcEjSSCt3TOGK9ikZENMwoe4Q75EOlEs0yqffad08W2SOCQUq6WKYOTIgxVPjZrHUNbObmNgIl3tuegjL/s1600/91633.png" group-title="🔹Music",Kiss Kiss TV
+#EXTINF:-1 tvg-id="KissKissTV.it" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC6BTzE2gp7vLbSZlPOWA5WsoXaD-TpV21j6nG3cqoBZQpW1Bc8Bo6I0KufHk3aCNZJGHFGev5sPLsoYJn-DeQ7dI7-EwNd-Ba-_72uRkWU4TkcEjSSCt3TOGK9ikZENMwoe4Q75EOlEs0yqffad08W2SOCQUq6WKYOTIgxVPjZrHUNbObmNgIl3tuegjL/s1600/91633.png" group-title="🔹Music",Kiss Kiss TV
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg941-SHq9EEBPTtaT8k6IniIxmsBldok8ju0Crk6B60MGlJwZGWUEkbge6B6TbuhfSv2tuZlvQJjq6qy79EX0fynFJfx3QWKXhAEe_Ip4buiBvRV3VAh-xFxR9MN89bjdSWObdEig02u581Dw-6DzKFCNFSVkpIzAXMmo9S07eXuoIdA_6G0nm25HGHEm/s1600/91692.png" group-title="🔹Music",Megogo Music
