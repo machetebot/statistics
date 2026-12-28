@@ -4000,7 +4000,7 @@ https://cd.radyoph.com:8000/rns128
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuRQi4gJxPFmaZwZNFfoc8G0v5sCaB5E2bXqCsdKsqJQO_tLmQhbVbWAK8Juc6tHCh3Y0I-L2KyL7FofvLnIMUMyn0Pz3slExPSsmSsXtA_jE4kk_59_cqg4Ci9qoU9M32oH9o88yscAziMkMrMmSbUl2gCY_hbTeUhQSH-Y1tgUmczfSTbvxfXwO4QA6j/s1600/92226.png" group-title="🔹Sports",DYRD 1161 AM
 #EXTVLCOPT:http-referrer=https://radyoph.com/
-#EXTVLCOPT:http-referrer-policy=origin-when-cross-originj
+#EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 https://prox.radyoph.com/s/5d9bf6fe0b9adaf3e10cce5853dae908|X-Requested-With=XMLHttpRequest&Referer=https://radyoph.com/
 #http://live.kiss102fmbohol.com:8000/dyrdam
