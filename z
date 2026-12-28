@@ -3995,14 +3995,15 @@ http://206.212.242.21:8080/live/4yNXhET6j/4992732590/22563.m3u8
 http://api.toonamiaftermath.com:3000/radio/playlist.m3u8
 #https://n5.toonamiaftermath.com/livehttporigin/radio/QoWLVY-9OOprC-chunklist.m3u8
 
-#EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2LFL3zNkVt-DiAMX48aYvvA94Isc50FOjKESF7_AbpgnN5JuXBk2x2kZlisXfkVp-jZ6c9iKpsw7g0IpoTGS_9kIgQ8YWrlKw1G36yn4BldyixuEU87gC02nI0nQACLghrKiK6uIPKkxstao69TZpoh88nYQrDW-E3pZlD79Pg1MxJ1idJ8j0P857o_VQ/s304/77844.png" group-title="🔹Radio",Radyo Ni Sano Guindulman  90.1
+#EXTINF:-1 tvg-id=""  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2LFL3zNkVt-DiAMX48aYvvA94Isc50FOjKESF7_AbpgnN5JuXBk2x2kZlisXfkVp-jZ6c9iKpsw7g0IpoTGS_9kIgQ8YWrlKw1G36yn4BldyixuEU87gC02nI0nQACLghrKiK6uIPKkxstao69TZpoh88nYQrDW-E3pZlD79Pg1MxJ1idJ8j0P857o_VQ/s304/77844.png" group-title="🔹Radio",Radyo Ni Sa no Guindulman  90.1
 https://cd.radyoph.com:8000/rns128
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuRQi4gJxPFmaZwZNFfoc8G0v5sCaB5E2bXqCsdKsqJQO_tLmQhbVbWAK8Juc6tHCh3Y0I-L2KyL7FofvLnIMUMyn0Pz3slExPSsmSsXtA_jE4kk_59_cqg4Ci9qoU9M32oH9o88yscAziMkMrMmSbUl2gCY_hbTeUhQSH-Y1tgUmczfSTbvxfXwO4QA6j/s1600/92226.png" group-title="🔹Sports",DYRD 1161 AM
 #EXTVLCOPT:http-referrer=https://radyoph.com/
-#EXTVLCOPT:http-referrer-policy=origin-when-cross-origin
+#EXTVLCOPT:http-referrer-policy=origin-when-cross-originj
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 https://prox.radyoph.com/s/5d9bf6fe0b9adaf3e10cce5853dae908|X-Requested-With=XMLHttpRequest&Referer=https://radyoph.com/
+#http://live.kiss102fmbohol.com:8000/dyrdam
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKFJZXqd_9jUAcrpW47FU99NxfumgZlSH8AKBuZ0z5UqZd4lTuDqJx8qTn814BwONr_VozTtoa65r7eSI3pv62iTtYx-14iRiIOMUVXNyAa0tgRv4oFWRGbBWJRiHsoKm0IFhHNny5M0UzqQliCHDPaVLElC8ybnf1yz7lc479foQHFuOxwa4h4PaqCT0R/s480/77853.png" group-title="🔹Radio",Radyo Jagna 100.9
 #EXTVLCOPT:http-referrer=https://radyoph.com/
