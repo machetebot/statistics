@@ -3144,61 +3144,61 @@ https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/pl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=metaleitor-tv
 
-#EXTINF:-1 tvg-id="VH1 Classic" tvg-logo="https://i.postimg.cc/qMJN897s/VH1Classic.png" group-title="🔹Music",VH1
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/qMJN897s/VH1Classic.png" group-title="🔹Music",VH1
 https://fl61.moveonjoy.com:443/VH1/tracks-v1a1/mono.ts.m3u8
 
-EXTINF:-1 tvg-id="JuiceTV" tvg-logo="https://i.postimg.cc/L43TXnWp/Juice-TV.png" group-title="🔹Music",Juice
-https://juicex.nz/hls/mystream.m3u8
+EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/L43TXnWp/Juice-TV.png" group-title="🔹Music",Juice
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 
-#EXTINF:-1 tvg-id="IQTv" tvg-logo="https://i.postimg.cc/HL6D8RgQ/IQ-Channel.png" group-title="🔹Music",IQ Channel
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/HL6D8RgQ/IQ-Channel.png" group-title="🔹Music",IQ Channel
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
 https://tvizle.tr/api/yayin?c=iq-channel
 
-#EXTINF:-1 tvg-id="RetroChannel" tvg-logo="https://i.postimg.cc/YS7817yG/The-Retro-Channel.png" group-title="🔹Music",The Retro Channel
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/YS7817yG/The-Retro-Channel.png" group-title="🔹Music",The Retro Channel
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Retro80's TV" tvg-logo="https://i.postimg.cc/mkHHkT1B/Retro-80s-TV.png" group-title="🔹Music",Retro 80's
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mkHHkT1B/Retro-80s-TV.png" group-title="🔹Music",Retro 80's
 https://bit.ly/3PzQYw5 
 
-#EXTINF:-1 tvg-id="RetroHits" tvg-logo="https://i.postimg.cc/ncTCKjGb/Retro-Hits.png" group-title="🔹Music",Retro Hits
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/ncTCKjGb/Retro-Hits.png" group-title="🔹Music",Retro Hits
 rtmp://vkvsd32.okcdn.ru/playback/7765205854979?stkn=2hUMECsn_X1bCuwKSKQRFhEPDcldcN2ZKLgFbYauC6XmkrL_lgdVtkZWZfjVF-u2YnbaAnya8MM&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:-1 tvg-id="MusicHorizon" tvg-logo="https://i.postimg.cc/7h7BcJSN/Music-Horizon.png" group-title="🔹Music",Music Horizon
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/7h7BcJSN/Music-Horizon.png" group-title="🔹Music",Music Horizon
 https://fl1003.bozztv.com/ushba67/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="FlareTV" tvg-logo="https://i.postimg.cc/vZ1vSVMS/Flare.png" group-title="🔹Music",FlareTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vZ1vSVMS/Flare.png" group-title="🔹Music",FlareTV
 https://fl1004.bozztv.com/ushba-monj/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="PulseStream" tvg-logo="https://i.postimg.cc/QNPpHwmM/Pulse-TV.png" group-title="🔹Music",Pulse Stream
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/QNPpHwmM/Pulse-TV.png" group-title="🔹Music",Pulse Stream
 https://fl1004.bozztv.com/ushba-mafia/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/L5ysJTnV/TDI.png" group-title="🔹Music",TDI Colombia
 https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
 
-#EXTINF:-1 tvg-id="QwestTV" tvg-logo="https://i.postimg.cc/rsVn8jQz/Qwest-TV.png" group-title="🔹Music",Qwest
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/rsVn8jQz/Qwest-TV.png" group-title="🔹Music",Qwest
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-60b0f65c0c8ffb002c821a75.m3u8?includeAllStreams=1&X-Plex-Product=Plex+Mediaverse&X-Plex-Token=LTSM7okKeRX4kzvzXpvW
 
-#EXTINF:-1 tvg-id="ClassicaTV" tvg-logo="https://i.postimg.cc/d3sZRvqn/Classica.png" group-title="🔹Music",Classica
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/d3sZRvqn/Classica.png" group-title="🔹Music",Classica
 https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DyQHXms7/mezzo-live-hd.png" group-title="🔹Music",Mezzo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36
 http://stream.mcquack.net/276/index.m3u8
 
-#EXTINF:-1 tvg-id="QelloConcerts" tvg-logo="https://i.postimg.cc/CMXCxwzT/Qello-Concerts.png" group-title="🔹Music",Qello Concerts
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/CMXCxwzT/Qello-Concerts.png" group-title="🔹Music",Qello Concerts
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=568&avod=1
 
-#EXTINF:-1 tvg-id="TheVoice" tvg-logo="https://i.postimg.cc/76BWDHQC/markup-62406.png" group-title="🔹Music",The Voice
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/76BWDHQC/markup-62406.png" group-title="🔹Music",The Voice
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
 
-#EXTINF:-1 tvg-id="Gugak TV" tvg-logo="https://i.postimg.cc/ry4QpNHJ/Gugak-TV.png" group-title="🔹Music",Gugak
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/ry4QpNHJ/Gugak-TV.png" group-title="🔹Music",Gugak
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KayoPops" tvg-logo="https://i.postimg.cc/65Yt4kHD/Kayo-Pops.png" group-title="🔹Music",Kayo Pops
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/65Yt4kHD/Kayo-Pops.png" group-title="🔹Music",Kayo Pops
 https://nl.utako.moe/kayopops/index.m3u8
 
-#EXTINF:-1 tvg-id="RTLDisco" tvg-logo="https://i.postimg.cc/GtNkk5kv/RTL-102-5-Disco.png" group-title="🔹Music",RTL Disco
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/GtNkk5kv/RTL-102-5-Disco.png" group-title="🔹Music",RTL Disco
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
 
 #EXTINF:-1 tvg-id="EuroIndieMusic" tvg-logo="https://i.postimg.cc/1XYdKcvs/5a60383c8410edb0ba40414b0d3a67b53a50bed911b1618cf9ae4c7871db4dd2.png" group-title="🔹Music",Euro Indie Music
