@@ -3762,7 +3762,7 @@ https://d3f4oii5n0oeqi.cloudfront.net/11701/88884648/hls/master.m3u8?ads._fw_app
 
 #https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6707cfa5da81682f2d1e6837.m3u8?includeAllStreams=1&x-plex-product=Plex+Mediaverse&x-plex-token=zW9_MadMxXLAnuQTPwVy&auto=0
 
-#EXTINF:-1 channel-id="mjh-10-masterchef" tvg-id="mjh-10-masterchef" tvg-logo="https://10.com.au/ip/s3/2022/09/02/3fff1b47f7c01770b7f0f319770d5362-1177252.png?image-profile=logo" group-title="🔹Kitchen Show",MasterChef Australia
+#EXTINF:-1 channel-id="mjh-10-masterchef" tvg-id="mjh-10-masterchef" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX8B6RaS2-cnh1yW5kf3G0XtwQjCZev0De2JFGigPhI7vNfcBNburoH_e73HsQ718bwWevsUk0XgBYe0r-3Po6MMi-rPkLip7JsyT2Obbz9nHhLBFff9gPsSUUlWLeeuhdBnODbjd2FwUyywcLQ9-9hBVe5AEwuGJsFk5vrNifIa-FdWkUT5IA2r6su61Q/s1600/92268.png" group-title="🔹Kitchen Show",MasterChef Australia
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/10-masterchef.m3u8
