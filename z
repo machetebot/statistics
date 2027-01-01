@@ -1702,11 +1702,12 @@ https://xemzi.short.gy/2000011
 https://xemzi.short.gy/2000008
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rcSRMh9/sky-sports-pl.png" group-title="🔹Sports", Sky Sports Premier League
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiAve7jIkvzMvEahKYZMt4qq43wv8G2r6AeixdOsbFTANv1tmKVS0B8XhgdILIeFCSBVXKYuZI6zrIjPvLgHhVainGcK1X_PQff_hY3ASARkv_49cSbO2Af8Ifn3bg6mMI9aaund-yGu6Rsb7XEAGdPf0alTDl2b3btCaFg6oGbTnpA4O5JvhCQE0ZjOA9/s1600/92352.png" group-title="🔹Sports", Sky Sports Premier League
 https://xemzi.short.gy/2000002
 
-#EXTINF:-1 tvg-name="Sky Sports Racing FHD" tvg-id="SkySp.Racing.HD.uk" tvg-logo="https://i.ibb.co/Hnp1hBz/sky-racing.png" group-title="🔹Sports" radio="false", Sky Sports Racing
-http://opplextv.cyou:8080/nasir6160/nasir/346385
+#EXTINF:-1 tvg-name="Sky Sports Racing FHD" tvg-id="SkySp.Racing.HD.uk" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0myl3RiMNBUQRIJnaK9nAm8kNjqoTgDNjYQH82YHxs4nxqW4mBSzblESLAS07c8zTzs9J1LsnPz3Dhkl-uM9euX6dorku2BJPkQk6SCh_vtaNDl17q8G6iGmsBaYTG1KQsJFNYUOjpYHlxCMhlejFcz_NBvOMdvLrv0nWXTsl1A3SDY3ICIB4_LyJEAX_/s1600/92351.png" group-title="🔹Sports" radio="false", Sky Sports Racing
+https://fi-06.smotret-televizor.sbs/live/NPPbIRht0m1Pz_Y4.m3u8
+#http://opplextv.cyou:8080/nasir6160/nasir/346385
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTINF:-1 tvg-name="Sky Sports F1 FHD" tvg-id="SkySp.F1.HD.uk" tvg-logo="https://object-streamo.emonaja.com/img/skysportsf1.webp" group-title="🔹Sports", Sky Sports F1
