@@ -2664,7 +2664,7 @@ http://31.77.79.29:8081/hls/Muzyka_2_int/playlist.m3u8
 https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/JCK572F1W9G64M5LPR44/hls3/now,-1m/m.m3u8|X-Requested-With=XMLHttpRequest&Referer=https://www.4ace.tv/
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMgxz21alSUIrHVhsEOjezLHc6t4ivZzco_WbInEX5_BGDHlxLzYeITRhf-yTaQ-_dqDmaHfnw9dF1ya950n9wqbPV6uDXeEchXCAOEJlYmPAJe6bdBDGc3FLjEilpRchJ6l3-2p4IQ7vDj7kgIRfr440Sw4zg0Zo38SZLlMiSS36RN2JrK-HOCkPMHysz/s1600/91562.png" group-title="🔹Music",Life TV
-https://lifetv.bitflip.ee/live/stream1.m3u8
+https://sporio.tv/api/proxy?url=https://lifetv.bitflip.ee/live/stream1.m3u8
 
 #EXTINF:-1 tvg-id="TheCountryNetwork.us" tvg-logo="https://i.postimg.cc/7qkBg5WK/TCN-Logo-1920x1080-300dpi-white-text.png" group-title="🔹Music",The Country Network
 https://sporio.tv/api/proxy?url=https://playout.solaosmedia.com/live/tcn/ads/master.m3u8
@@ -2673,7 +2673,7 @@ https://sporio.tv/api/proxy?url=https://playout.solaosmedia.com/live/tcn/ads/mas
 https://amg16902-amg16902c1-lightcast-worldwide-2931.playouts.now.amagi.tv/playlist/amg16902-americancountrynetworkfast-acnota-lightcastworldwide/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BalikpapanTV.id@SD" tvg-logo="https://i.imgur.com/P3whqna.png" group-title="🔹Music",Balikpapan TV
-http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8 
+https://sporio.tv/api/proxy?url=http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkXS6SOBhHJjajKg7oUIzEaKEOuJiB5d_iIFPZUXRYNc38ZtStuFZZHk2nyeHo_IuuDFfr2mcOMOnkAxUQ998L2Fn5BYXrwZq3BMWbHB8ZNUFaP43AJIS143PFlyvIp7oYVVXEtYC_2PTD0p8TxoDiUO0G4SJluP7Imzt8yDz0L06efgt0RrkUCUGHPCvP/s1600/90742.png" group-title="🔹Music",Music Information Channel
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
@@ -2720,7 +2720,7 @@ https://live03-col.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest_hr.mpd
 https://tvizle.tr/api/yayin?c=51-radio-tv
 
 #EXTINF:-1 tvg-id="LoveFM" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjkj0L440yDtHLdhKxZXOA4q6ipu2ApCRKKI3jBgOCIRZ6kbxWjYexFCIsl1M7kdZns4T9mkj56IS_403x_s3i1M9Wo2oM-YCh-wusIKY1orwpWDURbEPHBDKdTz-YWtOYOnQaJHpk4g1g5G4Nnx8MksT2U_wVKqM-y5XS9I-rFrAVpb4U5oHuaOIi26vL/s481/81040.png " group-title="🔹Music",Love FM
-https://56b50ada2d659.streamlock.net/LoveFM/livestream/playlist.m3u8
+https://sporio.tv/api/proxy?url=https://56b50ada2d659.streamlock.net/LoveFM/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisJ0F_rwV7ryKLaYjC8zZXCeX1Ikq4u4XBHA8MC6LdcbDgCjO-TfrSgKI8BLD3364f9bR8V0euhzpNFEzdifkKmJJb3kraay5zqvuak47SrcAJtcVcJHUJjIuaz1ny4Z1VIkJpDAMuEz4N3O4zejXL-N_xlBx88MPpH0AXpNM4j2huG2Je0_Q1VoF7H-LW/s1280/81209.png" group-title="🔹Music",MTV Classic
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
@@ -2766,10 +2766,10 @@ https://tvizle.tr/api/yayin?c=v-classic-tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://tv.city.bg/play/tshls/citytv/index.m3u8
 
-#EXTINF:-1 tvg-id="retrotv" tvg-logo="https://i.postimg.cc/g0BkH2h8/Retro-Music-TV.jpg" group-title="🔹Music",Retro Music+
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/g0BkH2h8/Retro-Music-TV.jpg" group-title="🔹Music",Retro Music+
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="retroplustvuno" tvg-logo="https://i.postimg.cc/Bb6wz8xQ/Retro.jpg" group-title="🔹Music",Retro Plus
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Bb6wz8xQ/Retro.jpg" group-title="🔹Music",Retro Plus
 https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioMonteCarloTV" tvg-logo="https://i.postimg.cc/D01hhnzV/monte-carlo-tv.png" group-title="🔹Music",Radio Monte Carlo
@@ -2825,13 +2825,13 @@ https://tvizle.tr/api/yayin?c=oxygen-music
 https://tvizle.tr/api/yayin?c=magic-tv
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_WcH_5dxn9OrAjC-2D46m3JrmqicxHXLaCq7glCK8GgStUk4BVBvLrPJ1Csx6ju1kHAFO6ALy78HtKTqynZOEnQGVeAoaGOnYK-LLNiyGRVToLRK7mECtrV2YaP8UJx73bnBeiNYUcoREE5E4z5xooOlBFB7j0vQrcdxGN-ajMxyHX1-DgDHfRdORvNWm/s1600/92277.png" group-title="🔹Music",Real Music TV
-https://webtv.topwebhost.gr:3302/stream/play.m3u8
+https://sporio.tv/api/proxy?url=https://webtv.topwebhost.gr:3302/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmNV5hkEoML02tacVXKZdV47upuu1-WWMiPvfOJCSdv2RtyYn-3YY3BuX_bnuD3_B1DgY7E4qZ4EvVvQb3ncDwZUn5cptfQRE-xTbRkXrfnAg6LxbkRS-Bd18rsuVJ7XJBzLKPbPDMmhxzoF_uWs8Z_oSXut9YhisOxplnyp9xVYRnkjcem03iIR42M3YH/s1600/92119.png" group-title="🔹Music",H!t Music
 https://cronos.mangora1.cfd/hitivi/usergendhh62jfcs5rnd.m3u8|X-Requested-With=XMLHttpRequest&Referer=https://canale-tv.net/
 
-#EXTINF:-1 tvg-id="KissKissTV.it" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC6BTzE2gp7vLbSZlPOWA5WsoXaD-TpV21j6nG3cqoBZQpW1Bc8Bo6I0KufHk3aCNZJGHFGev5sPLsoYJn-DeQ7dI7-EwNd-Ba-_72uRkWU4TkcEjSSCt3TOGK9ikZENMwoe4Q75EOlEs0yqffad08W2SOCQUq6WKYOTIgxVPjZrHUNbObmNgIl3tuegjL/s1600/91633.png" group-title="🔹Music",Kiss Kiss TV
-https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KissKissTV.it" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC6BTzE2gp7vLbSZlPOWA5WsoXaD-TpV21j6nG3cqoBZQpW1Bc8Bo6I0KufHk3aCNZJGHFGev5sPLsoYJn-DeQ7dI7-EwNd-Ba-_72uRkWU4TkcEjSSCt3TOGK9ikZENMwoe4Q75EOlEs0yqffad08W2SOCQUq6WKYOTIgxVPjZrHUNbObmNgIl3tuegjL/s1600/91633.png" group-title="🔹Music",Kiss Kiss
+https://sporio.tv/api/proxy?url=https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg941-SHq9EEBPTtaT8k6IniIxmsBldok8ju0Crk6B60MGlJwZGWUEkbge6B6TbuhfSv2tuZlvQJjq6qy79EX0fynFJfx3QWKXhAEe_Ip4buiBvRV3VAh-xFxR9MN89bjdSWObdEig02u581Dw-6DzKFCNFSVkpIzAXMmo9S07eXuoIdA_6G0nm25HGHEm/s1600/91692.png" group-title="🔹Music",Megogo Music
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
