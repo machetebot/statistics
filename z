@@ -779,7 +779,8 @@ https://sporio.tv/api/proxy?url=https://linear-916.frequency.stream/mt/vizio/916
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVcpdf72ssSBGGJ87omcGKvBlk3lg3nerKtaG7600xQ8KruWfYGzW2Nnlt2LIwzSHbk95H1Pmhcisn-3UWIfMwRp4cs0heNEq9ThVd9hyphenhyphenzieX2FnpRMO6mztRxcJnUnS2g9oZfUbmdw-Qff6GDqXwAIYFZlNtvLLKkkWoYeqrJZDCNMrja2qbH7XHYByK0/s1600/91138.png" group-title="🔹Sports",Extreme Sports
-https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/tracks-v1a1/mono.ts.m3u8
+https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8?rand=0.6609614988227532
+#https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihu4oesQWWYNfK43hzvMhAf0CShX9eYYZjlnLkz6OcbCYlHh0aOvr8w5NZGv6BQ53zYwYfy9eDrRw7Q4dDMfrpQgkHP_lgIxxg3lhFKwo6dUZVKPs_g8CJklkFB2KiUPbK4n08s4JdHSBO7msJHfz5tMTnFlZoOyzp3zorTselbc0ROMt0DQpbQqd2NmSb/s430/90662.png" group-title="🔹Sports",Xtrem Sports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
