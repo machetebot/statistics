@@ -1503,6 +1503,9 @@ https://atlantida1.aquax001.shop/tivisp/usergendl3f9xgfm1s.m3u8
 #EXTHTTP:{"Referer":"https://tvizle.tr/","referrer":"https://tvizle.tr/","Origin":"https://tvizle.tr","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://tvizle.tr/api/yayin?c=tyc-sports&i=0
 
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4uhr8ppdQgY6h9cPsarDUrFR-Pyp7OQIShoNOWlN0SCDClOPm8iajh1xkxYszDqNYr-hreVSOuHf2B1v-DaGlGXBRUxAQ-kR67TKIih1DyfNhh15UKoZoWh8wUBzs1EyOdsTU8pXNP_X03JzwIjphZOX20BSJvAogpUdckIECxMWsn8IQ5xi_WSVYk99r/s1600/92298.png" group-title="🔹Sports",TR Sports
+https://sporio.tv/api/proxy?url=https://livetr.teleromagna.it/mia/live/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjziZ9llCd6zQAJCmHF_ZS6oMqMVuXfuCXVvG3YWO_HUBw8WxREH-HlSsmeJtEj2f9Vkd-lmJYdZbi7xvTkVffy3VyRzJWzW4pV7JAHJNTgn1PPpPG7mlf_i1dfvRdhvZ-gyEukUNVL3Ty1JamWeo8JoE9Hw2B7V9pRotJpzIScWWOCCW1bDk16s8cIp66u/s1600/91814.png" group-title="🔹Sports",T Sports 7
 https://sporio.tv/api/proxy?url=https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 
@@ -2841,6 +2844,9 @@ https://sporio.tv/api/proxy?url=https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXwRjFKFZ5zL2-zPTRf4BDYsRbqUa0FGBcfDXh_gqLRZTW8xWVfMRjbtfsvE6NaZ_wpGnNoKag8ZL0RNvtb-GewOEg_vVppXHI8K74VUzxQBTDWvmeh9lH2eCftuLTs2RkMzRGKf3eXm1E0l2TzauUGtXVStm-AX0Xw8NPboIi2biZKbvvlCoudtVpd2uD/s1600/92281.png" group-title="🔹Music",Tele Musica TV
 https://sporio.tv/api/proxy?url=https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEFo7ORrG9seyFGUrdPaSbqbNEiCImHLj8RuHp1bzHpasng9LezdxxyjkMQprtatNUYP8rBX3fu7WfRj0kvaYnDO8uA0iF3dkUB9ggoeR57J3ArCfBkBTJK1MtV9FcVg2ajttMgLzh-4SDOmBcqSQZOYE6E0xaABjYW86CkWj320qA_vUKQkHyCqHRWObP/s1600/92286.png" group-title="🔹Music",M6 Music
+https://sporio.tv/api/proxy?url=https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAWA_e4IyCFyMEA1zFdjukHe8hx5WBaCBUTHWOQCQ4SURBEnKonKyeG1hWr8rnELo6x2x3DLaHysCLTv89S6D37TYVjjZ0krUDCVxuE0d1z-Lvp87Bn_q-jljA1VfR22Ylyaqd5Mts1cSl1csSAxyEdGky2wOiFvzBK7n_i2HoZ0VFN9VFV6ckDwOs5sAN/s216/81203.png" group-title="🔹Music",Audiokiss
 #EXTVLCOPT:http-referrer=https://tvizle.tr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/117.0
@@ -2878,6 +2884,10 @@ https://tvizle.tr/api/yayin?c=mi-musica-reggaeton
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FzYs2fdY/TVONE-Nicaragua.png" group-title="🔹Music",TVOne Nicaragua
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://hdbox.chunklistv.com/live?stream=tvone
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoVAvK5iqHRzcZINeBQW1aKknpTZNLrf7ttnhirm4C8rQ2HenyfbBznexhCqQigyVLz-5pNmdwkD44hyphenhyphenStBRi2lfJJ_t3MbrZelUhL_KT36n5fF_5JlyIx37opvb7OXAP7uowkYsUta8RDzrLzcqkRyi_2B5CYjZXEDg3PyY1WGhgW83So7NGo1pBfuZs4/s1600/92295.png" group-title="🔹Music",Match Music
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
+https://sporio.tv/api/proxy?url=https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/QtBRszrT/8XM-Logo.png" group-title="🔹Music",8XM
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
