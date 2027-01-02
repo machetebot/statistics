@@ -1366,6 +1366,40 @@ https://dokagents.site/live/pr5/mono.m3u8
 #EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://dokagents.site/live/prima4kk/mono.m3u8
 
+#EXTINF:-1 tvg-id="tsn1.ca" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVN099gHfvdv2qeWFGEP7XihJik0fQ-fqjnEORc698L5Ul_InZkCuCuwXeMR6S1NEHIqr9bocgO0IHV7KUEKRvHy1o4EtALFzaJi6mIf3ZQVdGa6nST_fSar6cHESyK_nYEgPkAkXVHpCqs_BDd2Rrr-TEr1Gt7a3_PZofU4eBz7iBfgncpXcErrUcgLsQ/s1600/92401.png" group-title="🔹Sports",TSN 1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 tvg-id="TSN2.ca@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBBgjU4ADxgWVqauRjuG8sFGR9urG6y2TwRaO0851MPEJi3rfp8kFFWiNHJFOQ79ZdIxGmxMsTl26OlZvTxDADbYzZFr39GdrAsmfoDL-47qfmoQ18w45LbJ9Jf2j9hCTZxqol8XIX24IdbgIAQaM6tNPC-9vkemiDlP3d4aqlPvFv7HFuEPl3L62Yrf15/s1600/92402.png" group-title="🔹Sports", TSN 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvQH46RULlaPDV4DeDpodWUGDKZ8lpEtjbZVYcMIyKnRfDR03_zj5kdO-qWCbndgPJwmq0B2jko7c_2VQUazWklUQTAbzuJJ3B5rW5EDSwtO0I7XxLbcQWQzBhPS5TA-7dLrMjfiDJOcuITIp4Gzw8BYVEGbJ8p2gMieFFzrj_Z1ZUCA3BkQ2J6P66qp3y/s1600/92403.png" group-title="🔹Sports", TSN 3
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 tvg-id="TSN4.ca@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0WZ9yZRhicUwT4v3YmrU1xztr654mJ12joHdZ9vTsjCVAuaAWD-mMNpSv9nEbwP4e-N6_7KAif19GMhJzlfIB-mTnO4Bj1cc45drOkcIC_b0iUf_1u2WZCgpt8-OYzha49MuBQgWuEYNgy12j-puNAkdx7HlkeTTfdQK10Fv8tgBTr7_YI7ktTP4m4EOn/s1600/92404.png" group-title="🔹Sports", TSN 4
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 tvg-id="TSN5.ca@HD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEia88fKEnfMSbFP7uqE2sVYPl91rFlmx9BVs5FZEP9aPkg5vpl_9WhslP9u3XfbMtT_RIXfUp1pyPQA4ZFJaOfz2Z7ZbFkhf_1FCwV3calZsbRPyHRpFA3_JOSsZ1acsjnsXS7Eb-ML1rsrZztQVK-s9b-wdMq7-0o1-YUr4AjYti-HZXcSJdxqOmcjesQ2/s1600/92405.png" group-title="🔹Sports", TSN 5
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 tvg-id="TSNTheOcho.ca" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGrLgGsKHmT15KyuN6rO7rHNvTYL0CWZIb1J4tT6v-JtYS39K4eyC9PZ06cj-GPM67GaDDC7Ruo-BG3TrLT0gLho7v7gso_HsqRgg8z8YdAMZO-q8Y5aRVsD7vHUhJOuPYBsvuJGJDvWiPgSjBEJ-D-OYTWEqcp6MyeXAiPRkY_8RmQsYAt6ur3ZfJP6tY/s1600/92400.png" group-title="🔹Sports",TSN: The Ocho
+#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+
 #EXTINF:-1 group-title="🔹Sports" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTRg4NUBl2Imd408cPUxjUsjUOvuS2UbDPkCRxWA4td9zLLc2FXHfvNsqO7wQNNi0tTP4bAUz88rT1jIdSoibFaBE3yn1LwiXClS6XfcVswqhyI_uBZ01Gz6-lvrGIh0Ggqoeb_BiITQjN0erreN677aQM54wvqOpcEqZAEk87stsPDiV1LT4KnW5SzNAK/s1600/91625.png",Arena Sport 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
@@ -1617,40 +1651,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/BeIN_Sports_XTRA_1_logo.svg/3840px-BeIN_Sports_XTRA_1_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnaill" group-title="🔹Sports" tvg-id="", BEIN Sports Xtra
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="tsn1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/TSN1.svg/3840px-TSN1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🔹Sports",TSN 1
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/TSN2.svg/3840px-TSN2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🔹Sports" tvg-id="TSN2.ca", TSN 2
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/TSN3.svg/3840px-TSN3.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🔹Sports" tvg-id="TSN3.ca", TSN 3
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/TSN4.svg/1280px-TSN4.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🔹Sports" tvg-id="TSN4.ca", TSN 4
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/TSN5.svg/1280px-TSN5.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🔹Sports" tvg-id="TSN5.ca", TSN 5
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/bellmediainc/NMEFCHPD2IZZUFW2QN34Y62HSA.jpg" group-title="🔹Sports",TSN: The Ocho
-#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
 
 #EXTINF:-1 tvg-id="FightSports.us@SD" group-title="🔹Sports" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_fightsport.png",Fight Sports
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
