@@ -1380,7 +1380,7 @@ https://dokagents.site/live/pr1/mono.m3u8
 #EXTHTTP:{"Referer":"https://tvron.me/","referrer":"https://tvron.me/","Origin":"https://tvron.me","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://dokagents.site/live/pr2/mono.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcsgH2RHcK5_ec0moPHcmUo3WX8rS_5NUXVh-72R6dbkFarTwdmqSDW6ciYqO8PkBqhFO_3eUp19BNY1BD9jNBgjBiTnPzU7G5ssxVPFyqASsvhMIMbE5AU4prptgNhj90HHGHVqNEg1d_EmOpkyA2Va_tsqUxlNFSKP5QhF7poiTIVn4oQ5MalT37h2u_/s1600/92362.png" group-title="🔹Sports",Prima Sport 3
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUipYo5C6PxtOG_almM1QIu0M9l2lyVhlnow4lES7418T3Cro4S6bWbZS3fQNP2Qe_GTtZvLldA3pM7HeQrCGivkmjou-J3EhchhtePRbvVFtBWPso6ZlRabCtFEuuUpLcS4GlnZsn1Rg1yS732yVtxQl35XePeCnrZ0yx24rb8snQCFrYdQT8RvUXvU_-/s1600/92366.png" group-title="🔹Sports",Prima Sport 3
 #EXTVLCOPT:http-referrer=https://tvron.me/
 #EXTVLCOPT:http-origin=https://tvron.me
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
